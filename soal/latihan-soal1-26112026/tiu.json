@@ -3,122 +3,527 @@
   "questions": [
     {
       "id": 1,
-      "topic": "Silogisme",
-      "question": "Semua analis teliti. Sebagian pegawai adalah analis. Kesimpulan yang tepat adalah ...",
+      "topic": "Analogi Verbal",
+      "question": "HIPOTESIS : VERIFIKASI = NASKAH : ...",
       "options": {
-        "A": "Semua pegawai teliti",
-        "B": "Sebagian pegawai teliti",
-        "C": "Tidak ada pegawai teliti",
-        "D": "Semua analis pegawai",
-        "E": "Sebagian analis tidak teliti"
+        "A": "Penyuntingan",
+        "B": "Penerbitan",
+        "C": "Pengetikan",
+        "D": "Pengarsipan",
+        "E": "Pembacaan"
       },
-      "answer": "B",
-      "explanation": "Sebagian pegawai termasuk analis; karena semua analis teliti, sebagian pegawai tersebut teliti.",
+      "answer": "A",
+      "explanation": "Hipotesis diuji melalui verifikasi; naskah diperiksa dan diperbaiki melalui penyuntingan. Hubungan yang dicari adalah objek dengan proses pemeriksaan/koreksinya, bukan tahap distribusi atau penggunaan.",
       "weight": 5
     },
     {
       "id": 2,
-      "topic": "Penalaran Induktif",
-      "question": "Data tiga bulan menunjukkan jumlah pengunjung naik setelah jam layanan diperpanjang. Kesimpulan paling hati-hati adalah ...",
+      "topic": "Silogisme Majemuk",
+      "question": "Seluruh auditor internal memahami standar pemeriksaan. Tidak seorang pun yang memahami standar pemeriksaan mengabaikan bukti material. Sebagian pegawai unit X adalah auditor internal. Kesimpulan yang pasti benar adalah ...",
       "options": {
-        "A": "Perpanjangan pasti satu-satunya penyebab",
-        "B": "Pada data tersebut terdapat hubungan kenaikan setelah perpanjangan",
-        "C": "Semua kantor harus memperpanjang layanan",
-        "D": "Pengunjung selalu naik setiap bulan",
-        "E": "Tidak ada faktor lain yang berpengaruh"
+        "A": "Semua pegawai unit X memahami standar pemeriksaan",
+        "B": "Sebagian pegawai unit X tidak mengabaikan bukti material",
+        "C": "Sebagian orang yang tidak mengabaikan bukti material bukan auditor internal",
+        "D": "Tidak ada pegawai unit X yang mengabaikan bukti material",
+        "E": "Semua orang yang memahami standar pemeriksaan bekerja di unit X"
       },
       "answer": "B",
-      "explanation": "Data menunjukkan pola, tetapi belum membuktikan hubungan sebab-akibat tunggal.",
+      "explanation": "Sebagian pegawai unit X merupakan auditor internal. Semua auditor internal memahami standar pemeriksaan, dan semua yang memahami standar itu tidak mengabaikan bukti material. Maka sebagian pegawai unit X pasti tidak mengabaikan bukti material. Premis tidak cukup untuk menyimpulkan bahwa seluruh pegawai unit X demikian.",
       "weight": 5
     },
     {
       "id": 3,
-      "topic": "Analitis",
-      "question": "Lima peserta A, B, C, D, E berbaris. A di depan B, C di belakang B, dan D paling depan. Siapa yang pasti berada setelah B?",
+      "topic": "Penalaran Kritis",
+      "question": "Sebuah survei kepuasan layanan memperoleh 92% jawaban puas. Tautan survei hanya dikirim melalui surel kepada pengguna yang berhasil menyelesaikan transaksi secara daring. Kesimpulan yang paling tepat adalah ...",
       "options": {
-        "A": "A",
-        "B": "D",
-        "C": "C",
-        "D": "Tidak dapat ditentukan",
-        "E": "E"
+        "A": "Kualitas seluruh kanal layanan telah mencapai 92% kepuasan",
+        "B": "Pengguna yang gagal menyelesaikan transaksi pasti tidak puas",
+        "C": "Hasil survei berpotensi terlalu mewakili pengguna yang berhasil bertransaksi daring",
+        "D": "Survei tersebut tidak memiliki nilai informasi sama sekali",
+        "E": "Kepuasan pengguna luring sama dengan kepuasan pengguna daring"
       },
       "answer": "C",
-      "explanation": "Ketentuan menyatakan C berada di belakang B.",
+      "explanation": "Kerangka sampel hanya mencakup pengguna yang berhasil menyelesaikan transaksi daring. Kelompok yang gagal atau memakai kanal lain tidak terwakili, sehingga hasil tidak otomatis menggambarkan seluruh pengguna.",
       "weight": 5
     },
     {
       "id": 4,
-      "topic": "Berhitung",
-      "question": "Sebuah barang seharga Rp240.000 mendapat diskon 15%. Harga setelah diskon adalah ...",
+      "topic": "Penalaran Analitis - Penjadwalan",
+      "question": "Lima berkas K, L, M, N, dan O diperiksa satu per satu. K harus diperiksa sebelum M. N tepat setelah L. O diperiksa sebelum K. Jika L diperiksa pada urutan kedua, berkas yang pasti menempati urutan keempat adalah ...",
       "options": {
-        "A": "Rp196.000",
-        "B": "Rp200.000",
-        "C": "Rp204.000",
-        "D": "Rp210.000",
-        "E": "Rp216.000"
+        "A": "Berkas K",
+        "B": "Berkas L",
+        "C": "Berkas M",
+        "D": "Berkas N",
+        "E": "Berkas O"
       },
-      "answer": "C",
-      "explanation": "Diskon 15% × 240.000 = 36.000; harga akhir Rp204.000.",
+      "answer": "A",
+      "explanation": "L di posisi 2 memaksa N di posisi 3. Tersisa posisi 1, 4, dan 5 untuk K, M, O. Karena O harus sebelum K dan K sebelum M, satu-satunya urutan yang mungkin pada posisi tersisa adalah O-K-M. Jadi K pasti berada di urutan keempat.",
       "weight": 5
     },
     {
       "id": 5,
-      "topic": "Deret Angka",
-      "question": "Tentukan angka berikutnya: 4, 7, 13, 22, 34, ...",
+      "topic": "Deret Angka Bertingkat",
+      "question": "Tentukan suku berikutnya dari deret: 5, 9, 18, 34, 59, 95, ...",
       "options": {
-        "A": "45",
-        "B": "47",
-        "C": "49",
-        "D": "51",
-        "E": "52"
+        "A": "132",
+        "B": "141",
+        "C": "144",
+        "D": "146",
+        "E": "150"
       },
       "answer": "C",
-      "explanation": "Selisih berturut-turut 3, 6, 9, 12, sehingga selanjutnya +15 = 49.",
+      "explanation": "Selisihnya 4, 9, 16, 25, 36, yaitu 2², 3², 4², 5², 6². Selisih berikutnya 7² = 49, sehingga suku berikutnya 95 + 49 = 144.",
       "weight": 5
     },
     {
       "id": 6,
-      "topic": "Perbandingan Kuantitatif",
-      "question": "Jika 3 mesin menghasilkan 180 unit dalam 2 jam, berapa unit dihasilkan 5 mesin dalam 2 jam dengan laju sama?",
+      "topic": "Aritmetika - Kerja Bersama",
+      "question": "Mesin A menyelesaikan satu pekerjaan dalam 12 jam, sedangkan mesin B dalam 18 jam. Keduanya bekerja bersama selama 4 jam, kemudian A berhenti. Berapa lama lagi B harus bekerja agar pekerjaan selesai?",
       "options": {
-        "A": "240",
-        "B": "270",
-        "C": "300",
-        "D": "330",
-        "E": "360"
+        "A": "6 jam",
+        "B": "7 jam",
+        "C": "8 jam",
+        "D": "9 jam",
+        "E": "10 jam"
       },
       "answer": "C",
-      "explanation": "Produksi per mesin dalam 2 jam = 60 unit; 5 mesin menghasilkan 300 unit.",
+      "explanation": "Laju gabungan = 1/12 + 1/18 = 5/36 pekerjaan per jam. Dalam 4 jam selesai 20/36 = 5/9. Sisa 4/9. Mesin B bekerja dengan laju 1/18, sehingga waktu tambahan = (4/9) ÷ (1/18) = 8 jam.",
       "weight": 5
     },
     {
       "id": 7,
-      "topic": "Soal Cerita",
-      "question": "Rina memiliki 3 kali jumlah buku Dodi. Jika total buku mereka 48, jumlah buku Rina adalah ...",
+      "topic": "Perbandingan Kuantitatif",
+      "question": "Diketahui x dan y bilangan positif serta x + y = 18. Kuantitas P = x² + y² dan Q = 170. Hubungan yang benar antara P dan Q adalah ...",
       "options": {
-        "A": "12",
-        "B": "24",
-        "C": "30",
-        "D": "36",
-        "E": "40"
+        "A": "P selalu lebih besar daripada Q",
+        "B": "P selalu lebih kecil daripada Q",
+        "C": "P selalu sama dengan Q",
+        "D": "P dapat bernilai 162, 170, maupun 290 pada pasangan x dan y yang memenuhi",
+        "E": "Hubungan P dan Q tidak dapat ditentukan karena x dan y tidak diketahui"
       },
       "answer": "D",
-      "explanation": "Misal Dodi x, Rina 3x. 4x=48 sehingga Rina=36.",
+      "explanation": "Dengan x+y=18, P minimum saat x=y=9, yaitu 162, lebih kecil dari 170. P=170 dapat terjadi saat xy=77, misalnya akar persamaan t²−18t+77=0 yaitu 7 dan 11. P dapat lebih besar, misalnya x=1 dan y=17 menghasilkan 290. Jadi ketiga hubungan mungkin.",
       "weight": 5
     },
     {
       "id": 8,
-      "topic": "Penalaran Matriks",
-      "question": "Pola bilangan pada matriks: baris pertama 2, 4, 6; baris kedua 3, 6, 9; baris ketiga 4, 8, ... Angka yang tepat adalah ...",
+      "topic": "Aritmetika - Persentase Beruntun",
+      "question": "Harga sebuah perangkat dinaikkan 20%, kemudian diberi potongan 15% dari harga setelah kenaikan. Jika harga akhirnya Rp1.020.000, harga sebelum kenaikan adalah ...",
       "options": {
-        "A": "10",
-        "B": "11",
-        "C": "12",
-        "D": "13",
-        "E": "14"
+        "A": "Rp950.000",
+        "B": "Rp975.000",
+        "C": "Rp1.000.000",
+        "D": "Rp1.025.000",
+        "E": "Rp1.050.000"
       },
       "answer": "C",
-      "explanation": "Setiap baris merupakan kelipatan 1, 2, dan 3 dari angka awal; 4, 8, 12.",
+      "explanation": "Faktor perubahan bersih = 1,20 × 0,85 = 1,02. Harga awal = Rp1.020.000 ÷ 1,02 = Rp1.000.000.",
+      "weight": 5
+    },
+    {
+      "id": 9,
+      "topic": "Perbandingan Campuran",
+      "question": "Larutan A mengandung 30% zat aktif dan larutan B mengandung 50% zat aktif. Berapa liter larutan B harus dicampurkan dengan 12 liter larutan A agar campuran 42% zat aktif?",
+      "options": {
+        "A": "12 liter",
+        "B": "15 liter",
+        "C": "18 liter",
+        "D": "20 liter",
+        "E": "24 liter"
+      },
+      "answer": "C",
+      "explanation": "Misalkan volume B = v. Kandungan aktif: 0,30(12)+0,50v = 0,42(12+v). Maka 3,6+0,5v=5,04+0,42v; 0,08v=1,44 sehingga v=18 liter.",
+      "weight": 5
+    },
+    {
+      "id": 10,
+      "topic": "Aljabar - Persamaan Simetris",
+      "question": "Jika a + b = 11 dan ab = 24, nilai a³ + b³ adalah ...",
+      "options": {
+        "A": "407",
+        "B": "451",
+        "C": "473",
+        "D": "495",
+        "E": "539"
+      },
+      "answer": "E",
+      "explanation": "Gunakan a³+b³=(a+b)³−3ab(a+b). Hasilnya 11³−3(24)(11)=1.331−792=539.",
+      "weight": 5
+    },
+    {
+      "id": 11,
+      "topic": "Geometri - Rasio Luas",
+      "question": "Sebuah persegi panjang memiliki keliling 68 cm. Panjangnya 4 cm lebih besar daripada dua kali lebarnya. Luas persegi panjang tersebut adalah ...",
+      "options": {
+        "A": "240 cm²",
+        "B": "252 cm²",
+        "C": "260 cm²",
+        "D": "273 cm²",
+        "E": "280 cm²"
+      },
+      "answer": "A",
+      "explanation": "Misalkan lebar = l dan panjang = 2l+4. Dari keliling: p+l=34, sehingga 3l+4=34 dan l=10; p=24. Luas = 24×10 = 240 cm².",
+      "weight": 5
+    },
+    {
+      "id": 12,
+      "topic": "Kecepatan Rata-rata",
+      "question": "Sebuah kendaraan menempuh 120 km pertama dengan kecepatan 60 km/jam dan 180 km berikutnya dengan kecepatan 90 km/jam. Kecepatan rata-rata untuk seluruh perjalanan adalah ...",
+      "options": {
+        "A": "70 km/jam",
+        "B": "72 km/jam",
+        "C": "75 km/jam",
+        "D": "78 km/jam",
+        "E": "80 km/jam"
+      },
+      "answer": "C",
+      "explanation": "Waktu bagian pertama = 120/60 = 2 jam. Waktu bagian kedua = 180/90 = 2 jam. Jarak total 300 km dan waktu total 4 jam, sehingga kecepatan rata-rata = 300/4 = 75 km/jam.",
+      "weight": 5
+    },
+    {
+      "id": 13,
+      "topic": "Peluang - Tanpa Pengembalian",
+      "question": "Dalam kotak terdapat 5 kartu merah, 4 kartu biru, dan 3 kartu hijau. Dua kartu diambil berturut-turut tanpa pengembalian. Peluang keduanya berwarna sama adalah ...",
+      "options": {
+        "A": "19/66",
+        "B": "17/66",
+        "C": "7/22",
+        "D": "5/18",
+        "E": "1/3"
+      },
+      "answer": "A",
+      "explanation": "Pasangan sewarna = C(5,2)+C(4,2)+C(3,2)=10+6+3=19. Semua pasangan = C(12,2)=66. Peluang = 19/66.",
+      "weight": 5
+    },
+    {
+      "id": 14,
+      "topic": "Himpunan - Inklusi Eksklusi",
+      "question": "Dari 120 peserta, 68 menyukai bahasa Inggris, 57 menyukai bahasa Jepang, dan 29 menyukai keduanya. Berapa peserta yang tidak menyukai kedua bahasa tersebut?",
+      "options": {
+        "A": "18 orang",
+        "B": "20 orang",
+        "C": "22 orang",
+        "D": "24 orang",
+        "E": "26 orang"
+      },
+      "answer": "D",
+      "explanation": "Yang menyukai minimal satu bahasa = 68+57−29 = 96. Yang tidak menyukai keduanya = 120−96 = 24 orang.",
+      "weight": 5
+    },
+    {
+      "id": 15,
+      "topic": "Deret Angka - Pola Selang-seling",
+      "question": "Lengkapi deret berikut: 2, 5, 6, 11, 18, 17, 54, 23, ...",
+      "options": {
+        "A": "108",
+        "B": "126",
+        "C": "144",
+        "D": "162",
+        "E": "216"
+      },
+      "answer": "D",
+      "explanation": "Pisahkan posisi ganjil dan genap. Posisi ganjil: 2, 6, 18, 54, ... dikali 3, sehingga berikutnya 162. Posisi genap: 5, 11, 17, 23 bertambah 6.",
+      "weight": 5
+    },
+    {
+      "id": 16,
+      "topic": "Penalaran Figural - Analogi",
+      "question": "Pada pasangan pertama, susunan simbol ▲○ berubah menjadi ○▲ karena urutan kedua bentuk dibalik. Dengan aturan transformasi yang sama, susunan ■◇ berubah menjadi ...",
+      "options": {
+        "A": "◇■",
+        "B": "■◇",
+        "C": "◇□",
+        "D": "□◇",
+        "E": "■○"
+      },
+      "answer": "A",
+      "explanation": "Transformasi pada pasangan contoh hanya membalik urutan dua simbol tanpa mengubah bentuknya: ▲○ menjadi ○▲. Maka ■◇ menjadi ◇■.",
+      "weight": 5
+    },
+    {
+      "id": 17,
+      "topic": "Analogi Verbal - Relasi Fungsi",
+      "question": "KOMPAS : ARAH = TERMOMETER : ...",
+      "options": {
+        "A": "Tekanan",
+        "B": "Kelembapan",
+        "C": "Suhu",
+        "D": "Kecepatan",
+        "E": "Ketinggian"
+      },
+      "answer": "C",
+      "explanation": "Kompas merupakan alat untuk menunjukkan arah, sedangkan termometer merupakan alat untuk mengukur suhu.",
+      "weight": 5
+    },
+    {
+      "id": 18,
+      "topic": "Evaluasi Argumen",
+      "question": "Pemerintah daerah ingin menyimpulkan bahwa penerapan sistem antrean digital memperpendek waktu tunggu. Bukti tambahan yang paling kuat untuk mendukung kesimpulan tersebut adalah ...",
+      "options": {
+        "A": "Jumlah unduhan aplikasi meningkat setiap minggu",
+        "B": "Petugas merasa sistem baru lebih modern",
+        "C": "Waktu tunggu sebelum dan sesudah penerapan dibandingkan pada hari dan jenis layanan sebanding",
+        "D": "Sebagian warga mengunggah tangkapan layar aplikasi",
+        "E": "Biaya pengadaan perangkat lebih rendah daripada perkiraan"
+      },
+      "answer": "C",
+      "explanation": "Perbandingan waktu tunggu pada kondisi layanan yang sebanding langsung menguji perubahan yang diklaim. Jumlah unduhan, kesan petugas, unggahan, dan biaya tidak mengukur waktu tunggu.",
+      "weight": 5
+    },
+    {
+      "id": 19,
+      "topic": "Evaluasi Argumen - Pelemahan",
+      "question": "Kepala unit menyatakan bahwa penurunan kesalahan administrasi terjadi karena pelatihan baru. Pernyataan mana yang paling melemahkan klaim sebab-akibat tersebut?",
+      "options": {
+        "A": "Pelatihan diikuti oleh hampir seluruh pegawai",
+        "B": "Pada periode yang sama, unit juga mengganti aplikasi dengan sistem validasi otomatis",
+        "C": "Materi pelatihan disusun oleh tenaga ahli",
+        "D": "Peserta memberikan penilaian positif terhadap instruktur",
+        "E": "Pelatihan berlangsung selama dua hari kerja"
+      },
+      "answer": "B",
+      "explanation": "Adanya perubahan sistem validasi pada waktu yang sama merupakan faktor alternatif yang dapat menjelaskan penurunan kesalahan. Karena itu, dampak pelatihan tidak dapat dipisahkan tanpa pengujian tambahan.",
+      "weight": 5
+    },
+    {
+      "id": 20,
+      "topic": "Logika Proposisional",
+      "question": "Jika laporan tervalidasi, maka laporan dapat diproses. Jika laporan dapat diproses, maka nomor registrasi diterbitkan. Ternyata nomor registrasi tidak diterbitkan. Kesimpulan logis yang sah adalah ...",
+      "options": {
+        "A": "Laporan pasti tervalidasi",
+        "B": "Laporan pasti dapat diproses",
+        "C": "Laporan tidak tervalidasi dan tidak dapat diproses",
+        "D": "Laporan tidak dapat diproses",
+        "E": "Tidak ada kesimpulan mengenai status laporan"
+      },
+      "answer": "C",
+      "explanation": "Rantai implikasi: tervalidasi → dapat diproses → nomor diterbitkan. Karena nomor tidak diterbitkan, modus tollens memberi kesimpulan laporan tidak dapat diproses; dari implikasi pertama, laporan juga tidak tervalidasi. Jadi laporan tidak tervalidasi dan tidak dapat diproses.",
+      "weight": 5
+    },
+    {
+      "id": 21,
+      "topic": "Kecukupan Data",
+      "question": "Apakah bilangan bulat n habis dibagi 6? (1) n habis dibagi 2. (2) n habis dibagi 3. Pernyataan yang tepat mengenai kecukupan data adalah ...",
+      "options": {
+        "A": "Pernyataan (1) saja cukup",
+        "B": "Pernyataan (2) saja cukup",
+        "C": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing sendiri tidak cukup",
+        "D": "Masing-masing pernyataan sendiri cukup",
+        "E": "Kedua pernyataan bersama-sama tidak cukup"
+      },
+      "answer": "C",
+      "explanation": "Bilangan bulat habis dibagi 6 jika dan hanya jika habis dibagi 2 dan 3. Syarat (1) saja atau (2) saja belum cukup, tetapi keduanya bersama-sama cukup.",
+      "weight": 5
+    },
+    {
+      "id": 22,
+      "topic": "Statistika - Rata-rata Gabungan",
+      "question": "Nilai rata-rata 18 peserta adalah 76. Setelah 6 peserta susulan mengikuti tes, rata-rata seluruh 24 peserta menjadi 78. Berapa rata-rata nilai keenam peserta susulan?",
+      "options": {
+        "A": "82",
+        "B": "83",
+        "C": "84",
+        "D": "85",
+        "E": "86"
+      },
+      "answer": "C",
+      "explanation": "Jumlah nilai awal = 18×76 = 1.368. Jumlah nilai seluruh peserta = 24×78 = 1.872. Jumlah nilai peserta susulan = 504. Rata-ratanya = 504÷6 = 84.",
+      "weight": 5
+    },
+    {
+      "id": 23,
+      "topic": "Aritmetika - Produktivitas",
+      "question": "Delapan petugas memproses 360 berkas dalam 6 jam dengan produktivitas sama. Setelah 2 jam, dua petugas dialihkan. Dengan laju kerja yang tetap, berapa total waktu sejak awal yang diperlukan untuk menyelesaikan 360 berkas?",
+      "options": {
+        "A": "6 jam 40 menit",
+        "B": "7 jam",
+        "C": "7 jam 20 menit",
+        "D": "7 jam 30 menit",
+        "E": "8 jam"
+      },
+      "answer": "C",
+      "explanation": "Laju per petugas per jam = 360/(8×6)=7,5 berkas. Dalam 2 jam oleh 8 petugas selesai 120 berkas, sisa 240. Enam petugas menghasilkan 45 berkas per jam, sehingga perlu 240/45 = 5⅓ jam. Total waktu = 2 + 5⅓ = 7⅓ jam, yaitu 7 jam 20 menit.",
+      "weight": 5
+    },
+    {
+      "id": 24,
+      "topic": "Teori Bilangan - Sisa Pembagian",
+      "question": "Suatu bilangan positif jika dibagi 5 bersisa 2 dan jika dibagi 7 bersisa 4. Bilangan terkecil yang lebih besar dari 100 dan memenuhi kedua syarat tersebut adalah ...",
+      "options": {
+        "A": "102",
+        "B": "107",
+        "C": "112",
+        "D": "117",
+        "E": "122"
+      },
+      "answer": "A",
+      "explanation": "Bilangan yang memenuhi berbentuk 5k+2. Bilangan terkecil yang lebih besar dari 100 dengan bentuk tersebut adalah 102; 102 dibagi 7 bersisa 4. Jadi jawabannya 102.",
+      "weight": 5
+    },
+    {
+      "id": 25,
+      "topic": "Penalaran Figural - Serial",
+      "question": "Perhatikan urutan arah panah: ↑, ↗, →, ↘, ↓, ... Jika setiap tahap berputar 45° searah jarum jam, simbol berikutnya adalah ...",
+      "options": {
+        "A": "↖",
+        "B": "←",
+        "C": "↙",
+        "D": "↘",
+        "E": "↗"
+      },
+      "answer": "C",
+      "explanation": "Arah panah berputar 45° searah jarum jam pada setiap tahap: atas, serong kanan atas, kanan, serong kanan bawah, bawah. Tahap berikutnya adalah serong kiri bawah (↙).",
+      "weight": 5
+    },
+    {
+      "id": 26,
+      "topic": "Deret Pecahan",
+      "question": "Tentukan suku berikutnya: 1/2, 2/3, 4/5, 8/9, 16/17, ...",
+      "options": {
+        "A": "24/25",
+        "B": "30/31",
+        "C": "31/32",
+        "D": "32/33",
+        "E": "32/35"
+      },
+      "answer": "D",
+      "explanation": "Pembilang berlipat dua: 1, 2, 4, 8, 16, 32. Penyebut selalu satu lebih besar dari pembilang: 2, 3, 5, 9, 17, 33. Jadi suku berikutnya 32/33.",
+      "weight": 5
+    },
+    {
+      "id": 27,
+      "topic": "Penalaran Figural - Matriks",
+      "question": "Dalam matriks 3 × 3, setiap baris mengikuti aturan bahwa kotak ketiga memuat gabungan berurutan dari simbol pada kotak pertama dan kedua. Baris I: △ | ○ | △○. Baris II: □ | ◇ | □◇. Baris III: ☆ | ▽ | ?. Simbol yang tepat untuk menggantikan tanda tanya adalah ...",
+      "options": {
+        "A": "▽☆",
+        "B": "☆▽",
+        "C": "☆◇",
+        "D": "□▽",
+        "E": "△☆"
+      },
+      "answer": "B",
+      "explanation": "Pada setiap baris, kotak ketiga menggabungkan simbol pertama lalu simbol kedua tanpa mengubah urutannya. Karena baris III dimulai dengan ☆ dan diikuti ▽, hasilnya ☆▽.",
+      "weight": 5
+    },
+    {
+      "id": 28,
+      "topic": "Penalaran Kalender",
+      "question": "Jika tanggal 1 suatu bulan jatuh pada hari Rabu dan bulan tersebut memiliki 31 hari, hari apakah tanggal 31 pada bulan yang sama?",
+      "options": {
+        "A": "Kamis",
+        "B": "Jumat",
+        "C": "Sabtu",
+        "D": "Minggu",
+        "E": "Senin"
+      },
+      "answer": "B",
+      "explanation": "Tanggal 31 berjarak 30 hari dari tanggal 1. Karena 30 mod 7 = 2, hari bergeser dua hari dari Rabu menjadi Jumat.",
+      "weight": 5
+    },
+    {
+      "id": 29,
+      "topic": "Aritmetika - Bunga Majemuk",
+      "question": "Modal Rp8.000.000 disimpan dengan bunga majemuk 5% per tahun. Nilai simpanan setelah dua tahun, tanpa biaya atau pajak, adalah ...",
+      "options": {
+        "A": "Rp8.800.000",
+        "B": "Rp8.820.000",
+        "C": "Rp8.840.000",
+        "D": "Rp8.880.000",
+        "E": "Rp8.900.000"
+      },
+      "answer": "B",
+      "explanation": "Nilai akhir = 8.000.000×(1,05)² = 8.000.000×1,1025 = Rp8.820.000.",
+      "weight": 5
+    },
+    {
+      "id": 30,
+      "topic": "Kombinatorika - Susunan dengan Syarat",
+      "question": "Enam buku berbeda akan disusun berjajar. Buku P dan Q harus berdampingan. Banyak susunan berbeda yang mungkin adalah ...",
+      "options": {
+        "A": "120",
+        "B": "180",
+        "C": "240",
+        "D": "360",
+        "E": "480"
+      },
+      "answer": "C",
+      "explanation": "Anggap P-Q sebagai satu blok. Bersama empat buku lain terdapat 5 objek yang dapat disusun 5! cara. Di dalam blok, P dan Q dapat bertukar posisi 2 cara. Total = 5!×2 = 240.",
+      "weight": 5
+    },
+    {
+      "id": 31,
+      "topic": "Analogi Verbal - Hubungan Sebab Akibat",
+      "question": "KOROSI : LOGAM = PEMBUSUKAN : ...",
+      "options": {
+        "A": "Mikroorganisme",
+        "B": "Bahan organik",
+        "C": "Kelembapan",
+        "D": "Oksigen",
+        "E": "Suhu"
+      },
+      "answer": "B",
+      "explanation": "Korosi merupakan proses kerusakan yang terjadi pada logam; pembusukan merupakan proses penguraian/kerusakan pada bahan organik. Pilihan lain dapat menjadi faktor atau penyebab, bukan objek yang mengalami proses.",
+      "weight": 5
+    },
+    {
+      "id": 32,
+      "topic": "Pemahaman Bacaan - Inferensi",
+      "question": "Sebuah laporan menyebutkan bahwa sejak diberlakukan sistem kerja hibrida, biaya listrik kantor turun 18%. Pada periode yang sama, luas ruang kantor yang digunakan juga dikurangi 25%. Inferensi yang paling dapat dipertanggungjawabkan adalah ...",
+      "options": {
+        "A": "Sistem kerja hibrida menyebabkan seluruh penurunan biaya listrik",
+        "B": "Pengurangan ruang kantor tidak berpengaruh terhadap biaya listrik",
+        "C": "Biaya listrik turun setelah dua perubahan diterapkan, tetapi kontribusi masing-masing belum dapat dipisahkan",
+        "D": "Sistem kerja hibrida selalu menurunkan biaya listrik minimal 18%",
+        "E": "Penghematan listrik akan tetap sama jika luas kantor dikembalikan"
+      },
+      "answer": "C",
+      "explanation": "Dua perubahan terjadi bersamaan. Data yang disampaikan hanya menunjukkan penurunan setelah keduanya diterapkan, bukan besarnya kontribusi kausal masing-masing perubahan.",
+      "weight": 5
+    },
+    {
+      "id": 33,
+      "topic": "Perbandingan Kuantitatif - Nilai Mutlak",
+      "question": "Untuk bilangan real x dengan −3 < x < 5, bandingkan P = |x−1| dan Q = 2. Pernyataan yang benar adalah ...",
+      "options": {
+        "A": "P selalu lebih kecil daripada Q",
+        "B": "P selalu sama dengan Q",
+        "C": "P selalu lebih besar daripada Q",
+        "D": "P dapat lebih kecil atau sama dengan Q, tetapi tidak pernah lebih besar",
+        "E": "P dapat lebih kecil, sama, atau lebih besar daripada Q"
+      },
+      "answer": "E",
+      "explanation": "Jika x=1, P=0 lebih kecil dari 2. Jika x=3, P=2 sama dengan Q. Jika x=4, P=3 lebih besar dari Q. Ketiga kemungkinan terjadi dalam interval yang diberikan.",
+      "weight": 5
+    },
+    {
+      "id": 34,
+      "topic": "Geometri - Volume dan Laju Pengisian",
+      "question": "Sebuah bak berbentuk balok berukuran panjang 2 m, lebar 1,5 m, dan tinggi 1,2 m. Bak mula-mula terisi sepertiga kapasitas. Air masuk dengan laju 24 liter per menit. Waktu yang diperlukan hingga bak penuh adalah ...",
+      "options": {
+        "A": "80 menit",
+        "B": "90 menit",
+        "C": "100 menit",
+        "D": "110 menit",
+        "E": "120 menit"
+      },
+      "answer": "C",
+      "explanation": "Volume bak = 2×1,5×1,2 = 3,6 m³ = 3.600 liter. Sisa dua pertiga = 2.400 liter. Waktu = 2.400÷24 = 100 menit.",
+      "weight": 5
+    },
+    {
+      "id": 35,
+      "topic": "Penalaran Analitis - Penempatan Tim",
+      "question": "Empat analis R, S, T, dan U ditempatkan masing-masing pada empat wilayah berbeda: Utara, Selatan, Timur, dan Barat. R tidak ditempatkan di Utara atau Barat. S ditempatkan di Selatan. T tidak ditempatkan di Timur. Wilayah yang ditempati U adalah ...",
+      "options": {
+        "A": "Utara",
+        "B": "Selatan",
+        "C": "Timur",
+        "D": "Barat",
+        "E": "Tidak dapat ditentukan"
+      },
+      "answer": "E",
+      "explanation": "S sudah menempati Selatan. R hanya mungkin di Timur atau Selatan, tetapi Selatan telah ditempati S, sehingga R di Timur. T tidak boleh di Timur dan Selatan sudah terpakai, sehingga T dapat di Utara atau Barat. U menempati wilayah tersisa; karena T masih memiliki dua kemungkinan, wilayah U juga belum tunggal. Jadi tidak dapat ditentukan.",
       "weight": 5
     }
   ]
