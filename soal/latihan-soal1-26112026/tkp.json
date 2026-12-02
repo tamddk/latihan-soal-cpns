@@ -1,0 +1,1265 @@
+{
+  "category": "TKP",
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Pelayanan Publik",
+      "question": "Warga lanjut usia kesulitan memahami prosedur layanan digital. Anda akan ...",
+      "options": {
+        "A": {
+          "text": "Mendampingi dengan sabar dan menjelaskan langkahnya secara sederhana",
+          "score": 5
+        },
+        "B": {
+          "text": "Meminta warga membaca petunjuk sendiri",
+          "score": 3
+        },
+        "C": {
+          "text": "Menyuruh datang kembali bersama keluarga",
+          "score": 4
+        },
+        "D": {
+          "text": "Mengabaikan karena antrean panjang",
+          "score": 1
+        },
+        "E": {
+          "text": "Meminta warga menggunakan jasa pihak lain",
+          "score": 2
+        }
+      },
+      "explanation": "Pelayanan inklusif mengutamakan bantuan yang ramah, jelas, dan sesuai kebutuhan."
+    },
+    {
+      "id": 2,
+      "topic": "Jejaring Kerja",
+      "question": "Unit lain terlambat mengirim data yang dibutuhkan tim Anda. Langkah terbaik adalah ...",
+      "options": {
+        "A": {
+          "text": "Menghubungi PIC, menyepakati tenggat realistis, dan menawarkan koordinasi",
+          "score": 5
+        },
+        "B": {
+          "text": "Langsung menyalahkan unit tersebut di grup",
+          "score": 2
+        },
+        "C": {
+          "text": "Mengerjakan tanpa data meski berisiko",
+          "score": 3
+        },
+        "D": {
+          "text": "Melaporkan tanpa mencoba komunikasi",
+          "score": 1
+        },
+        "E": {
+          "text": "Menahan pekerjaan tim lain",
+          "score": 2
+        }
+      },
+      "explanation": "Kolaborasi efektif dibangun melalui komunikasi, koordinasi, dan solusi bersama."
+    },
+    {
+      "id": 3,
+      "topic": "Sosial Budaya",
+      "question": "Rekan kerja memiliki kebiasaan budaya yang berbeda saat kegiatan kantor. Anda sebaiknya ...",
+      "options": {
+        "A": {
+          "text": "Menghormati perbedaan dan mencari kesepakatan yang nyaman bagi semua",
+          "score": 5
+        },
+        "B": {
+          "text": "Meminta ia mengikuti kebiasaan mayoritas",
+          "score": 3
+        },
+        "C": {
+          "text": "Menjadikan perbedaan sebagai bahan candaan",
+          "score": 1
+        },
+        "D": {
+          "text": "Menghindari bekerja dengannya",
+          "score": 2
+        },
+        "E": {
+          "text": "Memaksakan kebiasaan pribadi",
+          "score": 2
+        }
+      },
+      "explanation": "Sikap inklusif menghormati keberagaman tanpa diskriminasi."
+    },
+    {
+      "id": 4,
+      "topic": "Adaptasi TIK",
+      "question": "Instansi menerapkan aplikasi baru sementara Anda belum terbiasa. Anda akan ...",
+      "options": {
+        "A": {
+          "text": "Mempelajari panduan, mencoba, dan meminta pelatihan bila diperlukan",
+          "score": 5
+        },
+        "B": {
+          "text": "Tetap memakai cara lama tanpa izin",
+          "score": 2
+        },
+        "C": {
+          "text": "Menunggu sampai ada teguran",
+          "score": 3
+        },
+        "D": {
+          "text": "Meminta rekan mengerjakan semua",
+          "score": 1
+        },
+        "E": {
+          "text": "Menolak karena sudah nyaman dengan sistem lama",
+          "score": 1
+        }
+      },
+      "explanation": "Adaptif berarti mau belajar dan memanfaatkan teknologi untuk meningkatkan kinerja."
+    },
+    {
+      "id": 5,
+      "topic": "Profesionalisme",
+      "question": "Anda menyadari hasil pekerjaan sendiri mengandung kekeliruan sebelum diserahkan. Anda ...",
+      "options": {
+        "A": {
+          "text": "Memperbaiki, memeriksa ulang, dan memberi tahu pihak terkait bila berdampak",
+          "score": 5
+        },
+        "B": {
+          "text": "Menyembunyikan kesalahan",
+          "score": 1
+        },
+        "C": {
+          "text": "Menyalahkan instruksi",
+          "score": 2
+        },
+        "D": {
+          "text": "Tetap menyerahkan agar cepat",
+          "score": 2
+        },
+        "E": {
+          "text": "Menghapus bukti pekerjaan",
+          "score": 1
+        }
+      },
+      "explanation": "Profesionalisme mencakup tanggung jawab dan kualitas hasil kerja."
+    },
+    {
+      "id": 6,
+      "topic": "Anti Radikalisme",
+      "question": "Dalam forum daring kantor muncul ajakan membenci kelompok tertentu. Anda ...",
+      "options": {
+        "A": {
+          "text": "Tidak ikut menyebarkan, mengingatkan secara santun, dan melaporkan sesuai aturan",
+          "score": 5
+        },
+        "B": {
+          "text": "Membagikan agar ramai",
+          "score": 1
+        },
+        "C": {
+          "text": "Mendukung demi solidaritas",
+          "score": 2
+        },
+        "D": {
+          "text": "Membalas dengan ujaran kebencian",
+          "score": 1
+        },
+        "E": {
+          "text": "Membiarkan jika bukan kelompok sendiri",
+          "score": 2
+        }
+      },
+      "explanation": "Menolak intoleransi dan melaporkan konten berbahaya mendukung lingkungan aman."
+    },
+    {
+      "id": 7,
+      "topic": "Pelayanan Publik",
+      "question": "Ketika beban kerja meningkat, warga lanjut usia kesulitan memahami prosedur layanan digital. Anda akan ...",
+      "options": {
+        "A": {
+          "text": "Mendampingi dengan sabar dan menjelaskan langkahnya secara sederhana",
+          "score": 5
+        },
+        "B": {
+          "text": "Meminta warga membaca petunjuk sendiri",
+          "score": 3
+        },
+        "C": {
+          "text": "Menyuruh datang kembali bersama keluarga",
+          "score": 4
+        },
+        "D": {
+          "text": "Mengabaikan karena antrean panjang",
+          "score": 1
+        },
+        "E": {
+          "text": "Meminta warga menggunakan jasa pihak lain",
+          "score": 2
+        }
+      },
+      "explanation": "Pelayanan inklusif mengutamakan bantuan yang ramah, jelas, dan sesuai kebutuhan."
+    },
+    {
+      "id": 8,
+      "topic": "Jejaring Kerja",
+      "question": "Dalam koordinasi lintas bagian, unit lain terlambat mengirim data yang dibutuhkan tim Anda. Langkah terbaik adalah ...",
+      "options": {
+        "A": {
+          "text": "Menghubungi PIC, menyepakati tenggat realistis, dan menawarkan koordinasi",
+          "score": 5
+        },
+        "B": {
+          "text": "Langsung menyalahkan unit tersebut di grup",
+          "score": 2
+        },
+        "C": {
+          "text": "Mengerjakan tanpa data meski berisiko",
+          "score": 3
+        },
+        "D": {
+          "text": "Melaporkan tanpa mencoba komunikasi",
+          "score": 1
+        },
+        "E": {
+          "text": "Menahan pekerjaan tim lain",
+          "score": 2
+        }
+      },
+      "explanation": "Kolaborasi efektif dibangun melalui komunikasi, koordinasi, dan solusi bersama."
+    },
+    {
+      "id": 9,
+      "topic": "Sosial Budaya",
+      "question": "Saat menerima masukan masyarakat, rekan kerja memiliki kebiasaan budaya yang berbeda saat kegiatan kantor. Anda sebaiknya ...",
+      "options": {
+        "A": {
+          "text": "Menghormati perbedaan dan mencari kesepakatan yang nyaman bagi semua",
+          "score": 5
+        },
+        "B": {
+          "text": "Meminta ia mengikuti kebiasaan mayoritas",
+          "score": 3
+        },
+        "C": {
+          "text": "Menjadikan perbedaan sebagai bahan candaan",
+          "score": 1
+        },
+        "D": {
+          "text": "Menghindari bekerja dengannya",
+          "score": 2
+        },
+        "E": {
+          "text": "Memaksakan kebiasaan pribadi",
+          "score": 2
+        }
+      },
+      "explanation": "Sikap inklusif menghormati keberagaman tanpa diskriminasi."
+    },
+    {
+      "id": 10,
+      "topic": "Adaptasi TIK",
+      "question": "Ketika prosedur mengalami perubahan, instansi menerapkan aplikasi baru sementara Anda belum terbiasa. Anda akan ...",
+      "options": {
+        "A": {
+          "text": "Mempelajari panduan, mencoba, dan meminta pelatihan bila diperlukan",
+          "score": 5
+        },
+        "B": {
+          "text": "Tetap memakai cara lama tanpa izin",
+          "score": 2
+        },
+        "C": {
+          "text": "Menunggu sampai ada teguran",
+          "score": 3
+        },
+        "D": {
+          "text": "Meminta rekan mengerjakan semua",
+          "score": 1
+        },
+        "E": {
+          "text": "Menolak karena sudah nyaman dengan sistem lama",
+          "score": 1
+        }
+      },
+      "explanation": "Adaptif berarti mau belajar dan memanfaatkan teknologi untuk meningkatkan kinerja."
+    },
+    {
+      "id": 11,
+      "topic": "Profesionalisme",
+      "question": "Pada situasi dengan tenggat ketat, anda menyadari hasil pekerjaan sendiri mengandung kekeliruan sebelum diserahkan. Anda ...",
+      "options": {
+        "A": {
+          "text": "Memperbaiki, memeriksa ulang, dan memberi tahu pihak terkait bila berdampak",
+          "score": 5
+        },
+        "B": {
+          "text": "Menyembunyikan kesalahan",
+          "score": 1
+        },
+        "C": {
+          "text": "Menyalahkan instruksi",
+          "score": 2
+        },
+        "D": {
+          "text": "Tetap menyerahkan agar cepat",
+          "score": 2
+        },
+        "E": {
+          "text": "Menghapus bukti pekerjaan",
+          "score": 1
+        }
+      },
+      "explanation": "Profesionalisme mencakup tanggung jawab dan kualitas hasil kerja."
+    },
+    {
+      "id": 12,
+      "topic": "Anti Radikalisme",
+      "question": "Saat bekerja dalam tim baru, dalam forum daring kantor muncul ajakan membenci kelompok tertentu. Anda ...",
+      "options": {
+        "A": {
+          "text": "Tidak ikut menyebarkan, mengingatkan secara santun, dan melaporkan sesuai aturan",
+          "score": 5
+        },
+        "B": {
+          "text": "Membagikan agar ramai",
+          "score": 1
+        },
+        "C": {
+          "text": "Mendukung demi solidaritas",
+          "score": 2
+        },
+        "D": {
+          "text": "Membalas dengan ujaran kebencian",
+          "score": 1
+        },
+        "E": {
+          "text": "Membiarkan jika bukan kelompok sendiri",
+          "score": 2
+        }
+      },
+      "explanation": "Menolak intoleransi dan melaporkan konten berbahaya mendukung lingkungan aman."
+    },
+    {
+      "id": 13,
+      "topic": "Pelayanan Publik",
+      "question": "Ketika menemukan informasi yang belum jelas, warga lanjut usia kesulitan memahami prosedur layanan digital. Anda akan ...",
+      "options": {
+        "A": {
+          "text": "Mendampingi dengan sabar dan menjelaskan langkahnya secara sederhana",
+          "score": 5
+        },
+        "B": {
+          "text": "Meminta warga membaca petunjuk sendiri",
+          "score": 3
+        },
+        "C": {
+          "text": "Menyuruh datang kembali bersama keluarga",
+          "score": 4
+        },
+        "D": {
+          "text": "Mengabaikan karena antrean panjang",
+          "score": 1
+        },
+        "E": {
+          "text": "Meminta warga menggunakan jasa pihak lain",
+          "score": 2
+        }
+      },
+      "explanation": "Pelayanan inklusif mengutamakan bantuan yang ramah, jelas, dan sesuai kebutuhan."
+    },
+    {
+      "id": 14,
+      "topic": "Jejaring Kerja",
+      "question": "Dalam pelayanan dengan antrean panjang, unit lain terlambat mengirim data yang dibutuhkan tim Anda. Langkah terbaik adalah ...",
+      "options": {
+        "A": {
+          "text": "Menghubungi PIC, menyepakati tenggat realistis, dan menawarkan koordinasi",
+          "score": 5
+        },
+        "B": {
+          "text": "Langsung menyalahkan unit tersebut di grup",
+          "score": 2
+        },
+        "C": {
+          "text": "Mengerjakan tanpa data meski berisiko",
+          "score": 3
+        },
+        "D": {
+          "text": "Melaporkan tanpa mencoba komunikasi",
+          "score": 1
+        },
+        "E": {
+          "text": "Menahan pekerjaan tim lain",
+          "score": 2
+        }
+      },
+      "explanation": "Kolaborasi efektif dibangun melalui komunikasi, koordinasi, dan solusi bersama."
+    },
+    {
+      "id": 15,
+      "topic": "Sosial Budaya",
+      "question": "Ketika beban kerja meningkat, rekan kerja memiliki kebiasaan budaya yang berbeda saat kegiatan kantor. Anda sebaiknya ...",
+      "options": {
+        "A": {
+          "text": "Menghormati perbedaan dan mencari kesepakatan yang nyaman bagi semua",
+          "score": 5
+        },
+        "B": {
+          "text": "Meminta ia mengikuti kebiasaan mayoritas",
+          "score": 3
+        },
+        "C": {
+          "text": "Menjadikan perbedaan sebagai bahan candaan",
+          "score": 1
+        },
+        "D": {
+          "text": "Menghindari bekerja dengannya",
+          "score": 2
+        },
+        "E": {
+          "text": "Memaksakan kebiasaan pribadi",
+          "score": 2
+        }
+      },
+      "explanation": "Sikap inklusif menghormati keberagaman tanpa diskriminasi."
+    },
+    {
+      "id": 16,
+      "topic": "Adaptasi TIK",
+      "question": "Dalam koordinasi lintas bagian, instansi menerapkan aplikasi baru sementara Anda belum terbiasa. Anda akan ...",
+      "options": {
+        "A": {
+          "text": "Mempelajari panduan, mencoba, dan meminta pelatihan bila diperlukan",
+          "score": 5
+        },
+        "B": {
+          "text": "Tetap memakai cara lama tanpa izin",
+          "score": 2
+        },
+        "C": {
+          "text": "Menunggu sampai ada teguran",
+          "score": 3
+        },
+        "D": {
+          "text": "Meminta rekan mengerjakan semua",
+          "score": 1
+        },
+        "E": {
+          "text": "Menolak karena sudah nyaman dengan sistem lama",
+          "score": 1
+        }
+      },
+      "explanation": "Adaptif berarti mau belajar dan memanfaatkan teknologi untuk meningkatkan kinerja."
+    },
+    {
+      "id": 17,
+      "topic": "Profesionalisme",
+      "question": "Saat menerima masukan masyarakat, anda menyadari hasil pekerjaan sendiri mengandung kekeliruan sebelum diserahkan. Anda ...",
+      "options": {
+        "A": {
+          "text": "Memperbaiki, memeriksa ulang, dan memberi tahu pihak terkait bila berdampak",
+          "score": 5
+        },
+        "B": {
+          "text": "Menyembunyikan kesalahan",
+          "score": 1
+        },
+        "C": {
+          "text": "Menyalahkan instruksi",
+          "score": 2
+        },
+        "D": {
+          "text": "Tetap menyerahkan agar cepat",
+          "score": 2
+        },
+        "E": {
+          "text": "Menghapus bukti pekerjaan",
+          "score": 1
+        }
+      },
+      "explanation": "Profesionalisme mencakup tanggung jawab dan kualitas hasil kerja."
+    },
+    {
+      "id": 18,
+      "topic": "Anti Radikalisme",
+      "question": "Ketika prosedur mengalami perubahan, dalam forum daring kantor muncul ajakan membenci kelompok tertentu. Anda ...",
+      "options": {
+        "A": {
+          "text": "Tidak ikut menyebarkan, mengingatkan secara santun, dan melaporkan sesuai aturan",
+          "score": 5
+        },
+        "B": {
+          "text": "Membagikan agar ramai",
+          "score": 1
+        },
+        "C": {
+          "text": "Mendukung demi solidaritas",
+          "score": 2
+        },
+        "D": {
+          "text": "Membalas dengan ujaran kebencian",
+          "score": 1
+        },
+        "E": {
+          "text": "Membiarkan jika bukan kelompok sendiri",
+          "score": 2
+        }
+      },
+      "explanation": "Menolak intoleransi dan melaporkan konten berbahaya mendukung lingkungan aman."
+    },
+    {
+      "id": 19,
+      "topic": "Pelayanan Publik",
+      "question": "Pada situasi dengan tenggat ketat, warga lanjut usia kesulitan memahami prosedur layanan digital. Anda akan ...",
+      "options": {
+        "A": {
+          "text": "Mendampingi dengan sabar dan menjelaskan langkahnya secara sederhana",
+          "score": 5
+        },
+        "B": {
+          "text": "Meminta warga membaca petunjuk sendiri",
+          "score": 3
+        },
+        "C": {
+          "text": "Menyuruh datang kembali bersama keluarga",
+          "score": 4
+        },
+        "D": {
+          "text": "Mengabaikan karena antrean panjang",
+          "score": 1
+        },
+        "E": {
+          "text": "Meminta warga menggunakan jasa pihak lain",
+          "score": 2
+        }
+      },
+      "explanation": "Pelayanan inklusif mengutamakan bantuan yang ramah, jelas, dan sesuai kebutuhan."
+    },
+    {
+      "id": 20,
+      "topic": "Jejaring Kerja",
+      "question": "Saat bekerja dalam tim baru, unit lain terlambat mengirim data yang dibutuhkan tim Anda. Langkah terbaik adalah ...",
+      "options": {
+        "A": {
+          "text": "Menghubungi PIC, menyepakati tenggat realistis, dan menawarkan koordinasi",
+          "score": 5
+        },
+        "B": {
+          "text": "Langsung menyalahkan unit tersebut di grup",
+          "score": 2
+        },
+        "C": {
+          "text": "Mengerjakan tanpa data meski berisiko",
+          "score": 3
+        },
+        "D": {
+          "text": "Melaporkan tanpa mencoba komunikasi",
+          "score": 1
+        },
+        "E": {
+          "text": "Menahan pekerjaan tim lain",
+          "score": 2
+        }
+      },
+      "explanation": "Kolaborasi efektif dibangun melalui komunikasi, koordinasi, dan solusi bersama."
+    },
+    {
+      "id": 21,
+      "topic": "Sosial Budaya",
+      "question": "Ketika menemukan informasi yang belum jelas, rekan kerja memiliki kebiasaan budaya yang berbeda saat kegiatan kantor. Anda sebaiknya ...",
+      "options": {
+        "A": {
+          "text": "Menghormati perbedaan dan mencari kesepakatan yang nyaman bagi semua",
+          "score": 5
+        },
+        "B": {
+          "text": "Meminta ia mengikuti kebiasaan mayoritas",
+          "score": 3
+        },
+        "C": {
+          "text": "Menjadikan perbedaan sebagai bahan candaan",
+          "score": 1
+        },
+        "D": {
+          "text": "Menghindari bekerja dengannya",
+          "score": 2
+        },
+        "E": {
+          "text": "Memaksakan kebiasaan pribadi",
+          "score": 2
+        }
+      },
+      "explanation": "Sikap inklusif menghormati keberagaman tanpa diskriminasi."
+    },
+    {
+      "id": 22,
+      "topic": "Adaptasi TIK",
+      "question": "Dalam pelayanan dengan antrean panjang, instansi menerapkan aplikasi baru sementara Anda belum terbiasa. Anda akan ...",
+      "options": {
+        "A": {
+          "text": "Mempelajari panduan, mencoba, dan meminta pelatihan bila diperlukan",
+          "score": 5
+        },
+        "B": {
+          "text": "Tetap memakai cara lama tanpa izin",
+          "score": 2
+        },
+        "C": {
+          "text": "Menunggu sampai ada teguran",
+          "score": 3
+        },
+        "D": {
+          "text": "Meminta rekan mengerjakan semua",
+          "score": 1
+        },
+        "E": {
+          "text": "Menolak karena sudah nyaman dengan sistem lama",
+          "score": 1
+        }
+      },
+      "explanation": "Adaptif berarti mau belajar dan memanfaatkan teknologi untuk meningkatkan kinerja."
+    },
+    {
+      "id": 23,
+      "topic": "Profesionalisme",
+      "question": "Ketika beban kerja meningkat, anda menyadari hasil pekerjaan sendiri mengandung kekeliruan sebelum diserahkan. Anda ...",
+      "options": {
+        "A": {
+          "text": "Memperbaiki, memeriksa ulang, dan memberi tahu pihak terkait bila berdampak",
+          "score": 5
+        },
+        "B": {
+          "text": "Menyembunyikan kesalahan",
+          "score": 1
+        },
+        "C": {
+          "text": "Menyalahkan instruksi",
+          "score": 2
+        },
+        "D": {
+          "text": "Tetap menyerahkan agar cepat",
+          "score": 2
+        },
+        "E": {
+          "text": "Menghapus bukti pekerjaan",
+          "score": 1
+        }
+      },
+      "explanation": "Profesionalisme mencakup tanggung jawab dan kualitas hasil kerja."
+    },
+    {
+      "id": 24,
+      "topic": "Anti Radikalisme",
+      "question": "Dalam koordinasi lintas bagian, dalam forum daring kantor muncul ajakan membenci kelompok tertentu. Anda ...",
+      "options": {
+        "A": {
+          "text": "Tidak ikut menyebarkan, mengingatkan secara santun, dan melaporkan sesuai aturan",
+          "score": 5
+        },
+        "B": {
+          "text": "Membagikan agar ramai",
+          "score": 1
+        },
+        "C": {
+          "text": "Mendukung demi solidaritas",
+          "score": 2
+        },
+        "D": {
+          "text": "Membalas dengan ujaran kebencian",
+          "score": 1
+        },
+        "E": {
+          "text": "Membiarkan jika bukan kelompok sendiri",
+          "score": 2
+        }
+      },
+      "explanation": "Menolak intoleransi dan melaporkan konten berbahaya mendukung lingkungan aman."
+    },
+    {
+      "id": 25,
+      "topic": "Pelayanan Publik",
+      "question": "Saat menerima masukan masyarakat, warga lanjut usia kesulitan memahami prosedur layanan digital. Anda akan ...",
+      "options": {
+        "A": {
+          "text": "Mendampingi dengan sabar dan menjelaskan langkahnya secara sederhana",
+          "score": 5
+        },
+        "B": {
+          "text": "Meminta warga membaca petunjuk sendiri",
+          "score": 3
+        },
+        "C": {
+          "text": "Menyuruh datang kembali bersama keluarga",
+          "score": 4
+        },
+        "D": {
+          "text": "Mengabaikan karena antrean panjang",
+          "score": 1
+        },
+        "E": {
+          "text": "Meminta warga menggunakan jasa pihak lain",
+          "score": 2
+        }
+      },
+      "explanation": "Pelayanan inklusif mengutamakan bantuan yang ramah, jelas, dan sesuai kebutuhan."
+    },
+    {
+      "id": 26,
+      "topic": "Jejaring Kerja",
+      "question": "Ketika prosedur mengalami perubahan, unit lain terlambat mengirim data yang dibutuhkan tim Anda. Langkah terbaik adalah ...",
+      "options": {
+        "A": {
+          "text": "Menghubungi PIC, menyepakati tenggat realistis, dan menawarkan koordinasi",
+          "score": 5
+        },
+        "B": {
+          "text": "Langsung menyalahkan unit tersebut di grup",
+          "score": 2
+        },
+        "C": {
+          "text": "Mengerjakan tanpa data meski berisiko",
+          "score": 3
+        },
+        "D": {
+          "text": "Melaporkan tanpa mencoba komunikasi",
+          "score": 1
+        },
+        "E": {
+          "text": "Menahan pekerjaan tim lain",
+          "score": 2
+        }
+      },
+      "explanation": "Kolaborasi efektif dibangun melalui komunikasi, koordinasi, dan solusi bersama."
+    },
+    {
+      "id": 27,
+      "topic": "Sosial Budaya",
+      "question": "Pada situasi dengan tenggat ketat, rekan kerja memiliki kebiasaan budaya yang berbeda saat kegiatan kantor. Anda sebaiknya ...",
+      "options": {
+        "A": {
+          "text": "Menghormati perbedaan dan mencari kesepakatan yang nyaman bagi semua",
+          "score": 5
+        },
+        "B": {
+          "text": "Meminta ia mengikuti kebiasaan mayoritas",
+          "score": 3
+        },
+        "C": {
+          "text": "Menjadikan perbedaan sebagai bahan candaan",
+          "score": 1
+        },
+        "D": {
+          "text": "Menghindari bekerja dengannya",
+          "score": 2
+        },
+        "E": {
+          "text": "Memaksakan kebiasaan pribadi",
+          "score": 2
+        }
+      },
+      "explanation": "Sikap inklusif menghormati keberagaman tanpa diskriminasi."
+    },
+    {
+      "id": 28,
+      "topic": "Adaptasi TIK",
+      "question": "Saat bekerja dalam tim baru, instansi menerapkan aplikasi baru sementara Anda belum terbiasa. Anda akan ...",
+      "options": {
+        "A": {
+          "text": "Mempelajari panduan, mencoba, dan meminta pelatihan bila diperlukan",
+          "score": 5
+        },
+        "B": {
+          "text": "Tetap memakai cara lama tanpa izin",
+          "score": 2
+        },
+        "C": {
+          "text": "Menunggu sampai ada teguran",
+          "score": 3
+        },
+        "D": {
+          "text": "Meminta rekan mengerjakan semua",
+          "score": 1
+        },
+        "E": {
+          "text": "Menolak karena sudah nyaman dengan sistem lama",
+          "score": 1
+        }
+      },
+      "explanation": "Adaptif berarti mau belajar dan memanfaatkan teknologi untuk meningkatkan kinerja."
+    },
+    {
+      "id": 29,
+      "topic": "Profesionalisme",
+      "question": "Ketika menemukan informasi yang belum jelas, anda menyadari hasil pekerjaan sendiri mengandung kekeliruan sebelum diserahkan. Anda ...",
+      "options": {
+        "A": {
+          "text": "Memperbaiki, memeriksa ulang, dan memberi tahu pihak terkait bila berdampak",
+          "score": 5
+        },
+        "B": {
+          "text": "Menyembunyikan kesalahan",
+          "score": 1
+        },
+        "C": {
+          "text": "Menyalahkan instruksi",
+          "score": 2
+        },
+        "D": {
+          "text": "Tetap menyerahkan agar cepat",
+          "score": 2
+        },
+        "E": {
+          "text": "Menghapus bukti pekerjaan",
+          "score": 1
+        }
+      },
+      "explanation": "Profesionalisme mencakup tanggung jawab dan kualitas hasil kerja."
+    },
+    {
+      "id": 30,
+      "topic": "Anti Radikalisme",
+      "question": "Dalam pelayanan dengan antrean panjang, dalam forum daring kantor muncul ajakan membenci kelompok tertentu. Anda ...",
+      "options": {
+        "A": {
+          "text": "Tidak ikut menyebarkan, mengingatkan secara santun, dan melaporkan sesuai aturan",
+          "score": 5
+        },
+        "B": {
+          "text": "Membagikan agar ramai",
+          "score": 1
+        },
+        "C": {
+          "text": "Mendukung demi solidaritas",
+          "score": 2
+        },
+        "D": {
+          "text": "Membalas dengan ujaran kebencian",
+          "score": 1
+        },
+        "E": {
+          "text": "Membiarkan jika bukan kelompok sendiri",
+          "score": 2
+        }
+      },
+      "explanation": "Menolak intoleransi dan melaporkan konten berbahaya mendukung lingkungan aman."
+    },
+    {
+      "id": 31,
+      "topic": "Pelayanan Publik",
+      "question": "Ketika beban kerja meningkat, warga lanjut usia kesulitan memahami prosedur layanan digital. Anda akan ...",
+      "options": {
+        "A": {
+          "text": "Mendampingi dengan sabar dan menjelaskan langkahnya secara sederhana",
+          "score": 5
+        },
+        "B": {
+          "text": "Meminta warga membaca petunjuk sendiri",
+          "score": 3
+        },
+        "C": {
+          "text": "Menyuruh datang kembali bersama keluarga",
+          "score": 4
+        },
+        "D": {
+          "text": "Mengabaikan karena antrean panjang",
+          "score": 1
+        },
+        "E": {
+          "text": "Meminta warga menggunakan jasa pihak lain",
+          "score": 2
+        }
+      },
+      "explanation": "Pelayanan inklusif mengutamakan bantuan yang ramah, jelas, dan sesuai kebutuhan."
+    },
+    {
+      "id": 32,
+      "topic": "Jejaring Kerja",
+      "question": "Dalam koordinasi lintas bagian, unit lain terlambat mengirim data yang dibutuhkan tim Anda. Langkah terbaik adalah ...",
+      "options": {
+        "A": {
+          "text": "Menghubungi PIC, menyepakati tenggat realistis, dan menawarkan koordinasi",
+          "score": 5
+        },
+        "B": {
+          "text": "Langsung menyalahkan unit tersebut di grup",
+          "score": 2
+        },
+        "C": {
+          "text": "Mengerjakan tanpa data meski berisiko",
+          "score": 3
+        },
+        "D": {
+          "text": "Melaporkan tanpa mencoba komunikasi",
+          "score": 1
+        },
+        "E": {
+          "text": "Menahan pekerjaan tim lain",
+          "score": 2
+        }
+      },
+      "explanation": "Kolaborasi efektif dibangun melalui komunikasi, koordinasi, dan solusi bersama."
+    },
+    {
+      "id": 33,
+      "topic": "Sosial Budaya",
+      "question": "Saat menerima masukan masyarakat, rekan kerja memiliki kebiasaan budaya yang berbeda saat kegiatan kantor. Anda sebaiknya ...",
+      "options": {
+        "A": {
+          "text": "Menghormati perbedaan dan mencari kesepakatan yang nyaman bagi semua",
+          "score": 5
+        },
+        "B": {
+          "text": "Meminta ia mengikuti kebiasaan mayoritas",
+          "score": 3
+        },
+        "C": {
+          "text": "Menjadikan perbedaan sebagai bahan candaan",
+          "score": 1
+        },
+        "D": {
+          "text": "Menghindari bekerja dengannya",
+          "score": 2
+        },
+        "E": {
+          "text": "Memaksakan kebiasaan pribadi",
+          "score": 2
+        }
+      },
+      "explanation": "Sikap inklusif menghormati keberagaman tanpa diskriminasi."
+    },
+    {
+      "id": 34,
+      "topic": "Adaptasi TIK",
+      "question": "Ketika prosedur mengalami perubahan, instansi menerapkan aplikasi baru sementara Anda belum terbiasa. Anda akan ...",
+      "options": {
+        "A": {
+          "text": "Mempelajari panduan, mencoba, dan meminta pelatihan bila diperlukan",
+          "score": 5
+        },
+        "B": {
+          "text": "Tetap memakai cara lama tanpa izin",
+          "score": 2
+        },
+        "C": {
+          "text": "Menunggu sampai ada teguran",
+          "score": 3
+        },
+        "D": {
+          "text": "Meminta rekan mengerjakan semua",
+          "score": 1
+        },
+        "E": {
+          "text": "Menolak karena sudah nyaman dengan sistem lama",
+          "score": 1
+        }
+      },
+      "explanation": "Adaptif berarti mau belajar dan memanfaatkan teknologi untuk meningkatkan kinerja."
+    },
+    {
+      "id": 35,
+      "topic": "Profesionalisme",
+      "question": "Pada situasi dengan tenggat ketat, anda menyadari hasil pekerjaan sendiri mengandung kekeliruan sebelum diserahkan. Anda ...",
+      "options": {
+        "A": {
+          "text": "Memperbaiki, memeriksa ulang, dan memberi tahu pihak terkait bila berdampak",
+          "score": 5
+        },
+        "B": {
+          "text": "Menyembunyikan kesalahan",
+          "score": 1
+        },
+        "C": {
+          "text": "Menyalahkan instruksi",
+          "score": 2
+        },
+        "D": {
+          "text": "Tetap menyerahkan agar cepat",
+          "score": 2
+        },
+        "E": {
+          "text": "Menghapus bukti pekerjaan",
+          "score": 1
+        }
+      },
+      "explanation": "Profesionalisme mencakup tanggung jawab dan kualitas hasil kerja."
+    },
+    {
+      "id": 36,
+      "topic": "Anti Radikalisme",
+      "question": "Saat bekerja dalam tim baru, dalam forum daring kantor muncul ajakan membenci kelompok tertentu. Anda ...",
+      "options": {
+        "A": {
+          "text": "Tidak ikut menyebarkan, mengingatkan secara santun, dan melaporkan sesuai aturan",
+          "score": 5
+        },
+        "B": {
+          "text": "Membagikan agar ramai",
+          "score": 1
+        },
+        "C": {
+          "text": "Mendukung demi solidaritas",
+          "score": 2
+        },
+        "D": {
+          "text": "Membalas dengan ujaran kebencian",
+          "score": 1
+        },
+        "E": {
+          "text": "Membiarkan jika bukan kelompok sendiri",
+          "score": 2
+        }
+      },
+      "explanation": "Menolak intoleransi dan melaporkan konten berbahaya mendukung lingkungan aman."
+    },
+    {
+      "id": 37,
+      "topic": "Pelayanan Publik",
+      "question": "Ketika menemukan informasi yang belum jelas, warga lanjut usia kesulitan memahami prosedur layanan digital. Anda akan ...",
+      "options": {
+        "A": {
+          "text": "Mendampingi dengan sabar dan menjelaskan langkahnya secara sederhana",
+          "score": 5
+        },
+        "B": {
+          "text": "Meminta warga membaca petunjuk sendiri",
+          "score": 3
+        },
+        "C": {
+          "text": "Menyuruh datang kembali bersama keluarga",
+          "score": 4
+        },
+        "D": {
+          "text": "Mengabaikan karena antrean panjang",
+          "score": 1
+        },
+        "E": {
+          "text": "Meminta warga menggunakan jasa pihak lain",
+          "score": 2
+        }
+      },
+      "explanation": "Pelayanan inklusif mengutamakan bantuan yang ramah, jelas, dan sesuai kebutuhan."
+    },
+    {
+      "id": 38,
+      "topic": "Jejaring Kerja",
+      "question": "Dalam pelayanan dengan antrean panjang, unit lain terlambat mengirim data yang dibutuhkan tim Anda. Langkah terbaik adalah ...",
+      "options": {
+        "A": {
+          "text": "Menghubungi PIC, menyepakati tenggat realistis, dan menawarkan koordinasi",
+          "score": 5
+        },
+        "B": {
+          "text": "Langsung menyalahkan unit tersebut di grup",
+          "score": 2
+        },
+        "C": {
+          "text": "Mengerjakan tanpa data meski berisiko",
+          "score": 3
+        },
+        "D": {
+          "text": "Melaporkan tanpa mencoba komunikasi",
+          "score": 1
+        },
+        "E": {
+          "text": "Menahan pekerjaan tim lain",
+          "score": 2
+        }
+      },
+      "explanation": "Kolaborasi efektif dibangun melalui komunikasi, koordinasi, dan solusi bersama."
+    },
+    {
+      "id": 39,
+      "topic": "Sosial Budaya",
+      "question": "Ketika beban kerja meningkat, rekan kerja memiliki kebiasaan budaya yang berbeda saat kegiatan kantor. Anda sebaiknya ...",
+      "options": {
+        "A": {
+          "text": "Menghormati perbedaan dan mencari kesepakatan yang nyaman bagi semua",
+          "score": 5
+        },
+        "B": {
+          "text": "Meminta ia mengikuti kebiasaan mayoritas",
+          "score": 3
+        },
+        "C": {
+          "text": "Menjadikan perbedaan sebagai bahan candaan",
+          "score": 1
+        },
+        "D": {
+          "text": "Menghindari bekerja dengannya",
+          "score": 2
+        },
+        "E": {
+          "text": "Memaksakan kebiasaan pribadi",
+          "score": 2
+        }
+      },
+      "explanation": "Sikap inklusif menghormati keberagaman tanpa diskriminasi."
+    },
+    {
+      "id": 40,
+      "topic": "Adaptasi TIK",
+      "question": "Dalam koordinasi lintas bagian, instansi menerapkan aplikasi baru sementara Anda belum terbiasa. Anda akan ...",
+      "options": {
+        "A": {
+          "text": "Mempelajari panduan, mencoba, dan meminta pelatihan bila diperlukan",
+          "score": 5
+        },
+        "B": {
+          "text": "Tetap memakai cara lama tanpa izin",
+          "score": 2
+        },
+        "C": {
+          "text": "Menunggu sampai ada teguran",
+          "score": 3
+        },
+        "D": {
+          "text": "Meminta rekan mengerjakan semua",
+          "score": 1
+        },
+        "E": {
+          "text": "Menolak karena sudah nyaman dengan sistem lama",
+          "score": 1
+        }
+      },
+      "explanation": "Adaptif berarti mau belajar dan memanfaatkan teknologi untuk meningkatkan kinerja."
+    },
+    {
+      "id": 41,
+      "topic": "Profesionalisme",
+      "question": "Saat menerima masukan masyarakat, anda menyadari hasil pekerjaan sendiri mengandung kekeliruan sebelum diserahkan. Anda ...",
+      "options": {
+        "A": {
+          "text": "Memperbaiki, memeriksa ulang, dan memberi tahu pihak terkait bila berdampak",
+          "score": 5
+        },
+        "B": {
+          "text": "Menyembunyikan kesalahan",
+          "score": 1
+        },
+        "C": {
+          "text": "Menyalahkan instruksi",
+          "score": 2
+        },
+        "D": {
+          "text": "Tetap menyerahkan agar cepat",
+          "score": 2
+        },
+        "E": {
+          "text": "Menghapus bukti pekerjaan",
+          "score": 1
+        }
+      },
+      "explanation": "Profesionalisme mencakup tanggung jawab dan kualitas hasil kerja."
+    },
+    {
+      "id": 42,
+      "topic": "Anti Radikalisme",
+      "question": "Ketika prosedur mengalami perubahan, dalam forum daring kantor muncul ajakan membenci kelompok tertentu. Anda ...",
+      "options": {
+        "A": {
+          "text": "Tidak ikut menyebarkan, mengingatkan secara santun, dan melaporkan sesuai aturan",
+          "score": 5
+        },
+        "B": {
+          "text": "Membagikan agar ramai",
+          "score": 1
+        },
+        "C": {
+          "text": "Mendukung demi solidaritas",
+          "score": 2
+        },
+        "D": {
+          "text": "Membalas dengan ujaran kebencian",
+          "score": 1
+        },
+        "E": {
+          "text": "Membiarkan jika bukan kelompok sendiri",
+          "score": 2
+        }
+      },
+      "explanation": "Menolak intoleransi dan melaporkan konten berbahaya mendukung lingkungan aman."
+    },
+    {
+      "id": 43,
+      "topic": "Pelayanan Publik",
+      "question": "Pada situasi dengan tenggat ketat, warga lanjut usia kesulitan memahami prosedur layanan digital. Anda akan ...",
+      "options": {
+        "A": {
+          "text": "Mendampingi dengan sabar dan menjelaskan langkahnya secara sederhana",
+          "score": 5
+        },
+        "B": {
+          "text": "Meminta warga membaca petunjuk sendiri",
+          "score": 3
+        },
+        "C": {
+          "text": "Menyuruh datang kembali bersama keluarga",
+          "score": 4
+        },
+        "D": {
+          "text": "Mengabaikan karena antrean panjang",
+          "score": 1
+        },
+        "E": {
+          "text": "Meminta warga menggunakan jasa pihak lain",
+          "score": 2
+        }
+      },
+      "explanation": "Pelayanan inklusif mengutamakan bantuan yang ramah, jelas, dan sesuai kebutuhan."
+    },
+    {
+      "id": 44,
+      "topic": "Jejaring Kerja",
+      "question": "Saat bekerja dalam tim baru, unit lain terlambat mengirim data yang dibutuhkan tim Anda. Langkah terbaik adalah ...",
+      "options": {
+        "A": {
+          "text": "Menghubungi PIC, menyepakati tenggat realistis, dan menawarkan koordinasi",
+          "score": 5
+        },
+        "B": {
+          "text": "Langsung menyalahkan unit tersebut di grup",
+          "score": 2
+        },
+        "C": {
+          "text": "Mengerjakan tanpa data meski berisiko",
+          "score": 3
+        },
+        "D": {
+          "text": "Melaporkan tanpa mencoba komunikasi",
+          "score": 1
+        },
+        "E": {
+          "text": "Menahan pekerjaan tim lain",
+          "score": 2
+        }
+      },
+      "explanation": "Kolaborasi efektif dibangun melalui komunikasi, koordinasi, dan solusi bersama."
+    },
+    {
+      "id": 45,
+      "topic": "Sosial Budaya",
+      "question": "Ketika menemukan informasi yang belum jelas, rekan kerja memiliki kebiasaan budaya yang berbeda saat kegiatan kantor. Anda sebaiknya ...",
+      "options": {
+        "A": {
+          "text": "Menghormati perbedaan dan mencari kesepakatan yang nyaman bagi semua",
+          "score": 5
+        },
+        "B": {
+          "text": "Meminta ia mengikuti kebiasaan mayoritas",
+          "score": 3
+        },
+        "C": {
+          "text": "Menjadikan perbedaan sebagai bahan candaan",
+          "score": 1
+        },
+        "D": {
+          "text": "Menghindari bekerja dengannya",
+          "score": 2
+        },
+        "E": {
+          "text": "Memaksakan kebiasaan pribadi",
+          "score": 2
+        }
+      },
+      "explanation": "Sikap inklusif menghormati keberagaman tanpa diskriminasi."
+    }
+  ]
+}

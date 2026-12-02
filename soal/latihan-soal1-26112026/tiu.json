@@ -1,0 +1,530 @@
+{
+  "category": "TIU",
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Silogisme",
+      "question": "Semua analis teliti. Sebagian pegawai adalah analis. Kesimpulan yang tepat adalah ...",
+      "options": {
+        "A": "Semua pegawai teliti",
+        "B": "Sebagian pegawai teliti",
+        "C": "Tidak ada pegawai teliti",
+        "D": "Semua analis pegawai",
+        "E": "Sebagian analis tidak teliti"
+      },
+      "answer": "B",
+      "explanation": "Sebagian pegawai termasuk analis; karena semua analis teliti, sebagian pegawai tersebut teliti.",
+      "weight": 5
+    },
+    {
+      "id": 2,
+      "topic": "Penalaran Induktif",
+      "question": "Data tiga bulan menunjukkan jumlah pengunjung naik setelah jam layanan diperpanjang. Kesimpulan paling hati-hati adalah ...",
+      "options": {
+        "A": "Perpanjangan pasti satu-satunya penyebab",
+        "B": "Pada data tersebut terdapat hubungan kenaikan setelah perpanjangan",
+        "C": "Semua kantor harus memperpanjang layanan",
+        "D": "Pengunjung selalu naik setiap bulan",
+        "E": "Tidak ada faktor lain yang berpengaruh"
+      },
+      "answer": "B",
+      "explanation": "Data menunjukkan pola, tetapi belum membuktikan hubungan sebab-akibat tunggal.",
+      "weight": 5
+    },
+    {
+      "id": 3,
+      "topic": "Analitis",
+      "question": "Lima peserta A, B, C, D, E berbaris. A di depan B, C di belakang B, dan D paling depan. Siapa yang pasti berada setelah B?",
+      "options": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "Tidak dapat ditentukan",
+        "E": "E"
+      },
+      "answer": "C",
+      "explanation": "Ketentuan menyatakan C berada di belakang B.",
+      "weight": 5
+    },
+    {
+      "id": 4,
+      "topic": "Berhitung",
+      "question": "Sebuah barang seharga Rp240.000 mendapat diskon 15%. Harga setelah diskon adalah ...",
+      "options": {
+        "A": "Rp196.000",
+        "B": "Rp200.000",
+        "C": "Rp204.000",
+        "D": "Rp210.000",
+        "E": "Rp216.000"
+      },
+      "answer": "C",
+      "explanation": "Diskon 15% × 240.000 = 36.000; harga akhir Rp204.000.",
+      "weight": 5
+    },
+    {
+      "id": 5,
+      "topic": "Deret Angka",
+      "question": "Tentukan angka berikutnya: 4, 7, 13, 22, 34, ...",
+      "options": {
+        "A": "45",
+        "B": "47",
+        "C": "49",
+        "D": "51",
+        "E": "52"
+      },
+      "answer": "C",
+      "explanation": "Selisih berturut-turut 3, 6, 9, 12, sehingga selanjutnya +15 = 49.",
+      "weight": 5
+    },
+    {
+      "id": 6,
+      "topic": "Perbandingan Kuantitatif",
+      "question": "Jika 3 mesin menghasilkan 180 unit dalam 2 jam, berapa unit dihasilkan 5 mesin dalam 2 jam dengan laju sama?",
+      "options": {
+        "A": "240",
+        "B": "270",
+        "C": "300",
+        "D": "330",
+        "E": "360"
+      },
+      "answer": "C",
+      "explanation": "Produksi per mesin dalam 2 jam = 60 unit; 5 mesin menghasilkan 300 unit.",
+      "weight": 5
+    },
+    {
+      "id": 7,
+      "topic": "Soal Cerita",
+      "question": "Rina memiliki 3 kali jumlah buku Dodi. Jika total buku mereka 48, jumlah buku Rina adalah ...",
+      "options": {
+        "A": "12",
+        "B": "24",
+        "C": "30",
+        "D": "36",
+        "E": "40"
+      },
+      "answer": "D",
+      "explanation": "Misal Dodi x, Rina 3x. 4x=48 sehingga Rina=36.",
+      "weight": 5
+    },
+    {
+      "id": 8,
+      "topic": "Penalaran Matriks",
+      "question": "Pola bilangan pada matriks: baris pertama 2, 4, 6; baris kedua 3, 6, 9; baris ketiga 4, 8, ... Angka yang tepat adalah ...",
+      "options": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "13",
+        "E": "14"
+      },
+      "answer": "C",
+      "explanation": "Setiap baris merupakan kelipatan 1, 2, dan 3 dari angka awal; 4, 8, 12.",
+      "weight": 5
+    },
+    {
+      "id": 9,
+      "topic": "Silogisme",
+      "question": "Semua analis teliti. Sebagian pegawai adalah analis. Kesimpulan yang tepat adalah ... [Variasi latihan 9]",
+      "options": {
+        "A": "Semua pegawai teliti",
+        "B": "Sebagian pegawai teliti",
+        "C": "Tidak ada pegawai teliti",
+        "D": "Semua analis pegawai",
+        "E": "Sebagian analis tidak teliti"
+      },
+      "answer": "B",
+      "explanation": "Sebagian pegawai termasuk analis; karena semua analis teliti, sebagian pegawai tersebut teliti.",
+      "weight": 5
+    },
+    {
+      "id": 10,
+      "topic": "Penalaran Induktif",
+      "question": "Data tiga bulan menunjukkan jumlah pengunjung naik setelah jam layanan diperpanjang. Kesimpulan paling hati-hati adalah ... [Variasi latihan 10]",
+      "options": {
+        "A": "Perpanjangan pasti satu-satunya penyebab",
+        "B": "Pada data tersebut terdapat hubungan kenaikan setelah perpanjangan",
+        "C": "Semua kantor harus memperpanjang layanan",
+        "D": "Pengunjung selalu naik setiap bulan",
+        "E": "Tidak ada faktor lain yang berpengaruh"
+      },
+      "answer": "B",
+      "explanation": "Data menunjukkan pola, tetapi belum membuktikan hubungan sebab-akibat tunggal.",
+      "weight": 5
+    },
+    {
+      "id": 11,
+      "topic": "Analitis",
+      "question": "Lima peserta A, B, C, D, E berbaris. A di depan B, C di belakang B, dan D paling depan. Siapa yang pasti berada setelah B? [Variasi latihan 11]",
+      "options": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "Tidak dapat ditentukan",
+        "E": "E"
+      },
+      "answer": "C",
+      "explanation": "Ketentuan menyatakan C berada di belakang B.",
+      "weight": 5
+    },
+    {
+      "id": 12,
+      "topic": "Berhitung",
+      "question": "Sebuah barang seharga Rp240.000 mendapat diskon 15%. Harga setelah diskon adalah ... [Variasi latihan 12]",
+      "options": {
+        "A": "Rp196.000",
+        "B": "Rp200.000",
+        "C": "Rp204.000",
+        "D": "Rp210.000",
+        "E": "Rp216.000"
+      },
+      "answer": "C",
+      "explanation": "Diskon 15% × 240.000 = 36.000; harga akhir Rp204.000.",
+      "weight": 5
+    },
+    {
+      "id": 13,
+      "topic": "Deret Angka",
+      "question": "Tentukan angka berikutnya: 4, 7, 13, 22, 34, ... [Variasi latihan 13]",
+      "options": {
+        "A": "45",
+        "B": "47",
+        "C": "49",
+        "D": "51",
+        "E": "52"
+      },
+      "answer": "C",
+      "explanation": "Selisih berturut-turut 3, 6, 9, 12, sehingga selanjutnya +15 = 49.",
+      "weight": 5
+    },
+    {
+      "id": 14,
+      "topic": "Perbandingan Kuantitatif",
+      "question": "Jika 3 mesin menghasilkan 180 unit dalam 2 jam, berapa unit dihasilkan 5 mesin dalam 2 jam dengan laju sama? [Variasi latihan 14]",
+      "options": {
+        "A": "240",
+        "B": "270",
+        "C": "300",
+        "D": "330",
+        "E": "360"
+      },
+      "answer": "C",
+      "explanation": "Produksi per mesin dalam 2 jam = 60 unit; 5 mesin menghasilkan 300 unit.",
+      "weight": 5
+    },
+    {
+      "id": 15,
+      "topic": "Soal Cerita",
+      "question": "Rina memiliki 3 kali jumlah buku Dodi. Jika total buku mereka 48, jumlah buku Rina adalah ... [Variasi latihan 15]",
+      "options": {
+        "A": "12",
+        "B": "24",
+        "C": "30",
+        "D": "36",
+        "E": "40"
+      },
+      "answer": "D",
+      "explanation": "Misal Dodi x, Rina 3x. 4x=48 sehingga Rina=36.",
+      "weight": 5
+    },
+    {
+      "id": 16,
+      "topic": "Penalaran Matriks",
+      "question": "Pola bilangan pada matriks: baris pertama 2, 4, 6; baris kedua 3, 6, 9; baris ketiga 4, 8, ... Angka yang tepat adalah ... [Variasi latihan 16]",
+      "options": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "13",
+        "E": "14"
+      },
+      "answer": "C",
+      "explanation": "Setiap baris merupakan kelipatan 1, 2, dan 3 dari angka awal; 4, 8, 12.",
+      "weight": 5
+    },
+    {
+      "id": 17,
+      "topic": "Silogisme",
+      "question": "Semua analis teliti. Sebagian pegawai adalah analis. Kesimpulan yang tepat adalah ... [Variasi latihan 17]",
+      "options": {
+        "A": "Semua pegawai teliti",
+        "B": "Sebagian pegawai teliti",
+        "C": "Tidak ada pegawai teliti",
+        "D": "Semua analis pegawai",
+        "E": "Sebagian analis tidak teliti"
+      },
+      "answer": "B",
+      "explanation": "Sebagian pegawai termasuk analis; karena semua analis teliti, sebagian pegawai tersebut teliti.",
+      "weight": 5
+    },
+    {
+      "id": 18,
+      "topic": "Penalaran Induktif",
+      "question": "Data tiga bulan menunjukkan jumlah pengunjung naik setelah jam layanan diperpanjang. Kesimpulan paling hati-hati adalah ... [Variasi latihan 18]",
+      "options": {
+        "A": "Perpanjangan pasti satu-satunya penyebab",
+        "B": "Pada data tersebut terdapat hubungan kenaikan setelah perpanjangan",
+        "C": "Semua kantor harus memperpanjang layanan",
+        "D": "Pengunjung selalu naik setiap bulan",
+        "E": "Tidak ada faktor lain yang berpengaruh"
+      },
+      "answer": "B",
+      "explanation": "Data menunjukkan pola, tetapi belum membuktikan hubungan sebab-akibat tunggal.",
+      "weight": 5
+    },
+    {
+      "id": 19,
+      "topic": "Analitis",
+      "question": "Lima peserta A, B, C, D, E berbaris. A di depan B, C di belakang B, dan D paling depan. Siapa yang pasti berada setelah B? [Variasi latihan 19]",
+      "options": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "Tidak dapat ditentukan",
+        "E": "E"
+      },
+      "answer": "C",
+      "explanation": "Ketentuan menyatakan C berada di belakang B.",
+      "weight": 5
+    },
+    {
+      "id": 20,
+      "topic": "Berhitung",
+      "question": "Sebuah barang seharga Rp240.000 mendapat diskon 15%. Harga setelah diskon adalah ... [Variasi latihan 20]",
+      "options": {
+        "A": "Rp196.000",
+        "B": "Rp200.000",
+        "C": "Rp204.000",
+        "D": "Rp210.000",
+        "E": "Rp216.000"
+      },
+      "answer": "C",
+      "explanation": "Diskon 15% × 240.000 = 36.000; harga akhir Rp204.000.",
+      "weight": 5
+    },
+    {
+      "id": 21,
+      "topic": "Deret Angka",
+      "question": "Tentukan angka berikutnya: 4, 7, 13, 22, 34, ... [Variasi latihan 21]",
+      "options": {
+        "A": "45",
+        "B": "47",
+        "C": "49",
+        "D": "51",
+        "E": "52"
+      },
+      "answer": "C",
+      "explanation": "Selisih berturut-turut 3, 6, 9, 12, sehingga selanjutnya +15 = 49.",
+      "weight": 5
+    },
+    {
+      "id": 22,
+      "topic": "Perbandingan Kuantitatif",
+      "question": "Jika 3 mesin menghasilkan 180 unit dalam 2 jam, berapa unit dihasilkan 5 mesin dalam 2 jam dengan laju sama? [Variasi latihan 22]",
+      "options": {
+        "A": "240",
+        "B": "270",
+        "C": "300",
+        "D": "330",
+        "E": "360"
+      },
+      "answer": "C",
+      "explanation": "Produksi per mesin dalam 2 jam = 60 unit; 5 mesin menghasilkan 300 unit.",
+      "weight": 5
+    },
+    {
+      "id": 23,
+      "topic": "Soal Cerita",
+      "question": "Rina memiliki 3 kali jumlah buku Dodi. Jika total buku mereka 48, jumlah buku Rina adalah ... [Variasi latihan 23]",
+      "options": {
+        "A": "12",
+        "B": "24",
+        "C": "30",
+        "D": "36",
+        "E": "40"
+      },
+      "answer": "D",
+      "explanation": "Misal Dodi x, Rina 3x. 4x=48 sehingga Rina=36.",
+      "weight": 5
+    },
+    {
+      "id": 24,
+      "topic": "Penalaran Matriks",
+      "question": "Pola bilangan pada matriks: baris pertama 2, 4, 6; baris kedua 3, 6, 9; baris ketiga 4, 8, ... Angka yang tepat adalah ... [Variasi latihan 24]",
+      "options": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "13",
+        "E": "14"
+      },
+      "answer": "C",
+      "explanation": "Setiap baris merupakan kelipatan 1, 2, dan 3 dari angka awal; 4, 8, 12.",
+      "weight": 5
+    },
+    {
+      "id": 25,
+      "topic": "Silogisme",
+      "question": "Semua analis teliti. Sebagian pegawai adalah analis. Kesimpulan yang tepat adalah ... [Variasi latihan 25]",
+      "options": {
+        "A": "Semua pegawai teliti",
+        "B": "Sebagian pegawai teliti",
+        "C": "Tidak ada pegawai teliti",
+        "D": "Semua analis pegawai",
+        "E": "Sebagian analis tidak teliti"
+      },
+      "answer": "B",
+      "explanation": "Sebagian pegawai termasuk analis; karena semua analis teliti, sebagian pegawai tersebut teliti.",
+      "weight": 5
+    },
+    {
+      "id": 26,
+      "topic": "Penalaran Induktif",
+      "question": "Data tiga bulan menunjukkan jumlah pengunjung naik setelah jam layanan diperpanjang. Kesimpulan paling hati-hati adalah ... [Variasi latihan 26]",
+      "options": {
+        "A": "Perpanjangan pasti satu-satunya penyebab",
+        "B": "Pada data tersebut terdapat hubungan kenaikan setelah perpanjangan",
+        "C": "Semua kantor harus memperpanjang layanan",
+        "D": "Pengunjung selalu naik setiap bulan",
+        "E": "Tidak ada faktor lain yang berpengaruh"
+      },
+      "answer": "B",
+      "explanation": "Data menunjukkan pola, tetapi belum membuktikan hubungan sebab-akibat tunggal.",
+      "weight": 5
+    },
+    {
+      "id": 27,
+      "topic": "Analitis",
+      "question": "Lima peserta A, B, C, D, E berbaris. A di depan B, C di belakang B, dan D paling depan. Siapa yang pasti berada setelah B? [Variasi latihan 27]",
+      "options": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "Tidak dapat ditentukan",
+        "E": "E"
+      },
+      "answer": "C",
+      "explanation": "Ketentuan menyatakan C berada di belakang B.",
+      "weight": 5
+    },
+    {
+      "id": 28,
+      "topic": "Berhitung",
+      "question": "Sebuah barang seharga Rp240.000 mendapat diskon 15%. Harga setelah diskon adalah ... [Variasi latihan 28]",
+      "options": {
+        "A": "Rp196.000",
+        "B": "Rp200.000",
+        "C": "Rp204.000",
+        "D": "Rp210.000",
+        "E": "Rp216.000"
+      },
+      "answer": "C",
+      "explanation": "Diskon 15% × 240.000 = 36.000; harga akhir Rp204.000.",
+      "weight": 5
+    },
+    {
+      "id": 29,
+      "topic": "Deret Angka",
+      "question": "Tentukan angka berikutnya: 4, 7, 13, 22, 34, ... [Variasi latihan 29]",
+      "options": {
+        "A": "45",
+        "B": "47",
+        "C": "49",
+        "D": "51",
+        "E": "52"
+      },
+      "answer": "C",
+      "explanation": "Selisih berturut-turut 3, 6, 9, 12, sehingga selanjutnya +15 = 49.",
+      "weight": 5
+    },
+    {
+      "id": 30,
+      "topic": "Perbandingan Kuantitatif",
+      "question": "Jika 3 mesin menghasilkan 180 unit dalam 2 jam, berapa unit dihasilkan 5 mesin dalam 2 jam dengan laju sama? [Variasi latihan 30]",
+      "options": {
+        "A": "240",
+        "B": "270",
+        "C": "300",
+        "D": "330",
+        "E": "360"
+      },
+      "answer": "C",
+      "explanation": "Produksi per mesin dalam 2 jam = 60 unit; 5 mesin menghasilkan 300 unit.",
+      "weight": 5
+    },
+    {
+      "id": 31,
+      "topic": "Soal Cerita",
+      "question": "Rina memiliki 3 kali jumlah buku Dodi. Jika total buku mereka 48, jumlah buku Rina adalah ... [Variasi latihan 31]",
+      "options": {
+        "A": "12",
+        "B": "24",
+        "C": "30",
+        "D": "36",
+        "E": "40"
+      },
+      "answer": "D",
+      "explanation": "Misal Dodi x, Rina 3x. 4x=48 sehingga Rina=36.",
+      "weight": 5
+    },
+    {
+      "id": 32,
+      "topic": "Penalaran Matriks",
+      "question": "Pola bilangan pada matriks: baris pertama 2, 4, 6; baris kedua 3, 6, 9; baris ketiga 4, 8, ... Angka yang tepat adalah ... [Variasi latihan 32]",
+      "options": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "13",
+        "E": "14"
+      },
+      "answer": "C",
+      "explanation": "Setiap baris merupakan kelipatan 1, 2, dan 3 dari angka awal; 4, 8, 12.",
+      "weight": 5
+    },
+    {
+      "id": 33,
+      "topic": "Silogisme",
+      "question": "Semua analis teliti. Sebagian pegawai adalah analis. Kesimpulan yang tepat adalah ... [Variasi latihan 33]",
+      "options": {
+        "A": "Semua pegawai teliti",
+        "B": "Sebagian pegawai teliti",
+        "C": "Tidak ada pegawai teliti",
+        "D": "Semua analis pegawai",
+        "E": "Sebagian analis tidak teliti"
+      },
+      "answer": "B",
+      "explanation": "Sebagian pegawai termasuk analis; karena semua analis teliti, sebagian pegawai tersebut teliti.",
+      "weight": 5
+    },
+    {
+      "id": 34,
+      "topic": "Penalaran Induktif",
+      "question": "Data tiga bulan menunjukkan jumlah pengunjung naik setelah jam layanan diperpanjang. Kesimpulan paling hati-hati adalah ... [Variasi latihan 34]",
+      "options": {
+        "A": "Perpanjangan pasti satu-satunya penyebab",
+        "B": "Pada data tersebut terdapat hubungan kenaikan setelah perpanjangan",
+        "C": "Semua kantor harus memperpanjang layanan",
+        "D": "Pengunjung selalu naik setiap bulan",
+        "E": "Tidak ada faktor lain yang berpengaruh"
+      },
+      "answer": "B",
+      "explanation": "Data menunjukkan pola, tetapi belum membuktikan hubungan sebab-akibat tunggal.",
+      "weight": 5
+    },
+    {
+      "id": 35,
+      "topic": "Analitis",
+      "question": "Lima peserta A, B, C, D, E berbaris. A di depan B, C di belakang B, dan D paling depan. Siapa yang pasti berada setelah B? [Variasi latihan 35]",
+      "options": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "Tidak dapat ditentukan",
+        "E": "E"
+      },
+      "answer": "C",
+      "explanation": "Ketentuan menyatakan C berada di belakang B.",
+      "weight": 5
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "category": "TWK",
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Nasionalisme",
+      "question": "Dalam kegiatan sekolah, siswa diminta memilih produk lokal untuk bazar. Sikap nasionalisme yang paling tepat adalah ...",
+      "options": {
+        "A": "Memilih produk lokal berkualitas dan mengenalkan keunggulannya",
+        "B": "Menolak semua produk luar negeri",
+        "C": "Memaksa seluruh peserta membeli produk tertentu",
+        "D": "Menganggap produk lokal selalu sempurna",
+        "E": "Menghindari kerja sama dengan pihak asing"
+      },
+      "answer": "A",
+      "explanation": "Nasionalisme diwujudkan dengan mencintai dan mendukung bangsa secara proporsional tanpa merendahkan bangsa lain.",
+      "weight": 5
+    },
+    {
+      "id": 2,
+      "topic": "Integritas",
+      "question": "Seorang pegawai menemukan kesalahan pencatatan yang menguntungkan dirinya. Tindakan berintegritas adalah ...",
+      "options": {
+        "A": "Membiarkannya karena tidak diketahui",
+        "B": "Segera melaporkan dan memperbaiki catatan sesuai prosedur",
+        "C": "Menunggu audit tahunan",
+        "D": "Menghapus dokumen terkait",
+        "E": "Meminta rekan ikut menutupi"
+      },
+      "answer": "B",
+      "explanation": "Integritas menuntut kejujuran dan kesesuaian tindakan dengan nilai serta aturan.",
+      "weight": 5
+    },
+    {
+      "id": 3,
+      "topic": "Bela Negara",
+      "question": "Contoh bela negara dalam kehidupan sehari-hari bagi warga sipil adalah ...",
+      "options": {
+        "A": "Menyebarkan informasi yang belum terverifikasi",
+        "B": "Mengutamakan kelompok sendiri",
+        "C": "Mematuhi hukum dan menjaga persatuan",
+        "D": "Menghindari kewajiban sosial",
+        "E": "Memaksakan pendapat"
+      },
+      "answer": "C",
+      "explanation": "Bela negara dapat dilakukan melalui kepatuhan hukum, kontribusi, dan menjaga persatuan.",
+      "weight": 5
+    },
+    {
+      "id": 4,
+      "topic": "Empat Konsensus",
+      "question": "Pancasila sebagai dasar negara berarti ...",
+      "options": {
+        "A": "Menjadi sumber nilai dan landasan penyelenggaraan negara",
+        "B": "Menggantikan seluruh peraturan teknis",
+        "C": "Hanya berlaku dalam upacara",
+        "D": "Menjadi aturan organisasi tertentu",
+        "E": "Tidak berkaitan dengan kebijakan publik"
+      },
+      "answer": "A",
+      "explanation": "Pancasila menjadi dasar filosofis dan sumber nilai dalam kehidupan bernegara.",
+      "weight": 5
+    },
+    {
+      "id": 5,
+      "topic": "Bahasa Indonesia",
+      "question": "Penggunaan bahasa Indonesia yang baik dalam pelayanan publik ditunjukkan dengan ...",
+      "options": {
+        "A": "Menggunakan istilah asing sebanyak mungkin",
+        "B": "Berbicara dengan bahasa daerah kepada semua orang",
+        "C": "Memakai kalimat jelas, santun, dan sesuai konteks",
+        "D": "Menggunakan singkatan internal tanpa penjelasan",
+        "E": "Menghindari komunikasi tertulis"
+      },
+      "answer": "C",
+      "explanation": "Bahasa Indonesia yang baik dan benar membantu komunikasi publik yang jelas dan inklusif.",
+      "weight": 5
+    },
+    {
+      "id": 6,
+      "topic": "Nasionalisme",
+      "question": "Dalam tim yang beranggotakan orang dari berbagai daerah, perilaku yang mencerminkan persatuan adalah ... (Situasi 6)",
+      "options": {
+        "A": "Menghargai perbedaan kebiasaan dan bekerja menuju tujuan bersama",
+        "B": "Membatasi interaksi berdasarkan asal daerah",
+        "C": "Menganggap budaya sendiri paling unggul",
+        "D": "Menolak pendapat minoritas",
+        "E": "Membentuk kelompok eksklusif"
+      },
+      "answer": "A",
+      "explanation": "Persatuan tumbuh melalui penghormatan terhadap keberagaman dan tujuan bersama.",
+      "weight": 5
+    },
+    {
+      "id": 7,
+      "topic": "Integritas",
+      "question": "Atasan meminta Anda mengubah tanggal dokumen agar terlihat tepat waktu. Anda sebaiknya ... (Situasi 7)",
+      "options": {
+        "A": "Mengikuti agar hubungan tetap baik",
+        "B": "Menolak secara santun dan menyampaikan data yang sebenarnya",
+        "C": "Mengubah sebagian tanggal",
+        "D": "Meminta orang lain melakukannya",
+        "E": "Menghapus dokumen lama"
+      },
+      "answer": "B",
+      "explanation": "Kejujuran administrasi harus dijaga meskipun terdapat tekanan.",
+      "weight": 5
+    },
+    {
+      "id": 8,
+      "topic": "Bela Negara",
+      "question": "Ketika menerima pesan provokatif yang berpotensi memecah belah masyarakat, tindakan tepat adalah ... (Situasi 8)",
+      "options": {
+        "A": "Meneruskan agar cepat diketahui",
+        "B": "Membalas dengan provokasi",
+        "C": "Memeriksa kebenaran dan tidak menyebarkan konten provokatif",
+        "D": "Mengubah isi pesan",
+        "E": "Menyimpan lalu menyebarkan di grup lain"
+      },
+      "answer": "C",
+      "explanation": "Sikap kritis terhadap informasi membantu menjaga ketahanan sosial dan persatuan.",
+      "weight": 5
+    },
+    {
+      "id": 9,
+      "topic": "UUD 1945",
+      "question": "Prinsip negara hukum mengandung makna bahwa ... (Situasi 9)",
+      "options": {
+        "A": "Kekuasaan dapat bertindak tanpa batas",
+        "B": "Semua tindakan pemerintahan harus berdasarkan hukum",
+        "C": "Hukum hanya mengikat masyarakat",
+        "D": "Pejabat memiliki kekebalan mutlak",
+        "E": "Aturan dapat diabaikan demi kepentingan pribadi"
+      },
+      "answer": "B",
+      "explanation": "Negara hukum menempatkan hukum sebagai dasar penyelenggaraan kekuasaan.",
+      "weight": 5
+    },
+    {
+      "id": 10,
+      "topic": "Bhinneka Tunggal Ika",
+      "question": "Makna semboyan Bhinneka Tunggal Ika dalam pelayanan adalah ... (Situasi 10)",
+      "options": {
+        "A": "Memberi layanan berbeda karena latar belakang",
+        "B": "Menyamakan semua budaya",
+        "C": "Menghormati keberagaman dalam satu kesatuan bangsa",
+        "D": "Mengutamakan kelompok mayoritas",
+        "E": "Menghindari warga yang berbeda pandangan"
+      },
+      "answer": "C",
+      "explanation": "Semboyan tersebut menegaskan persatuan dalam keberagaman.",
+      "weight": 5
+    },
+    {
+      "id": 11,
+      "topic": "NKRI",
+      "question": "Sikap yang tepat ketika terjadi perbedaan pandangan mengenai kebijakan daerah adalah ... (Situasi 11)",
+      "options": {
+        "A": "Menyelesaikan melalui dialog dan mekanisme konstitusional",
+        "B": "Mengajak memisahkan diri",
+        "C": "Melakukan intimidasi",
+        "D": "Menolak seluruh keputusan hukum",
+        "E": "Menyebarkan kebencian"
+      },
+      "answer": "A",
+      "explanation": "Perbedaan disalurkan melalui dialog dan mekanisme yang sah.",
+      "weight": 5
+    },
+    {
+      "id": 12,
+      "topic": "Bahasa Indonesia",
+      "question": "Kalimat efektif untuk pengumuman layanan adalah ... (Situasi 12)",
+      "options": {
+        "A": "Diharapkan kepada para warga agar supaya hadir",
+        "B": "Warga diminta hadir pukul 09.00 di aula pelayanan",
+        "C": "Kepada warga yang mana hadir",
+        "D": "Untuk dapat kiranya hadir semua",
+        "E": "Adalah merupakan kewajiban hadir"
+      },
+      "answer": "B",
+      "explanation": "Kalimat efektif menghindari pemborosan kata dan menyampaikan informasi secara jelas.",
+      "weight": 5
+    },
+    {
+      "id": 13,
+      "topic": "Nasionalisme",
+      "question": "Dalam tim yang beranggotakan orang dari berbagai daerah, perilaku yang mencerminkan persatuan adalah ... (Situasi 13)",
+      "options": {
+        "A": "Menghargai perbedaan kebiasaan dan bekerja menuju tujuan bersama",
+        "B": "Membatasi interaksi berdasarkan asal daerah",
+        "C": "Menganggap budaya sendiri paling unggul",
+        "D": "Menolak pendapat minoritas",
+        "E": "Membentuk kelompok eksklusif"
+      },
+      "answer": "A",
+      "explanation": "Persatuan tumbuh melalui penghormatan terhadap keberagaman dan tujuan bersama.",
+      "weight": 5
+    },
+    {
+      "id": 14,
+      "topic": "Integritas",
+      "question": "Atasan meminta Anda mengubah tanggal dokumen agar terlihat tepat waktu. Anda sebaiknya ... (Situasi 14)",
+      "options": {
+        "A": "Mengikuti agar hubungan tetap baik",
+        "B": "Menolak secara santun dan menyampaikan data yang sebenarnya",
+        "C": "Mengubah sebagian tanggal",
+        "D": "Meminta orang lain melakukannya",
+        "E": "Menghapus dokumen lama"
+      },
+      "answer": "B",
+      "explanation": "Kejujuran administrasi harus dijaga meskipun terdapat tekanan.",
+      "weight": 5
+    },
+    {
+      "id": 15,
+      "topic": "Bela Negara",
+      "question": "Ketika menerima pesan provokatif yang berpotensi memecah belah masyarakat, tindakan tepat adalah ... (Situasi 15)",
+      "options": {
+        "A": "Meneruskan agar cepat diketahui",
+        "B": "Membalas dengan provokasi",
+        "C": "Memeriksa kebenaran dan tidak menyebarkan konten provokatif",
+        "D": "Mengubah isi pesan",
+        "E": "Menyimpan lalu menyebarkan di grup lain"
+      },
+      "answer": "C",
+      "explanation": "Sikap kritis terhadap informasi membantu menjaga ketahanan sosial dan persatuan.",
+      "weight": 5
+    },
+    {
+      "id": 16,
+      "topic": "UUD 1945",
+      "question": "Prinsip negara hukum mengandung makna bahwa ... (Situasi 16)",
+      "options": {
+        "A": "Kekuasaan dapat bertindak tanpa batas",
+        "B": "Semua tindakan pemerintahan harus berdasarkan hukum",
+        "C": "Hukum hanya mengikat masyarakat",
+        "D": "Pejabat memiliki kekebalan mutlak",
+        "E": "Aturan dapat diabaikan demi kepentingan pribadi"
+      },
+      "answer": "B",
+      "explanation": "Negara hukum menempatkan hukum sebagai dasar penyelenggaraan kekuasaan.",
+      "weight": 5
+    },
+    {
+      "id": 17,
+      "topic": "Bhinneka Tunggal Ika",
+      "question": "Makna semboyan Bhinneka Tunggal Ika dalam pelayanan adalah ... (Situasi 17)",
+      "options": {
+        "A": "Memberi layanan berbeda karena latar belakang",
+        "B": "Menyamakan semua budaya",
+        "C": "Menghormati keberagaman dalam satu kesatuan bangsa",
+        "D": "Mengutamakan kelompok mayoritas",
+        "E": "Menghindari warga yang berbeda pandangan"
+      },
+      "answer": "C",
+      "explanation": "Semboyan tersebut menegaskan persatuan dalam keberagaman.",
+      "weight": 5
+    },
+    {
+      "id": 18,
+      "topic": "NKRI",
+      "question": "Sikap yang tepat ketika terjadi perbedaan pandangan mengenai kebijakan daerah adalah ... (Situasi 18)",
+      "options": {
+        "A": "Menyelesaikan melalui dialog dan mekanisme konstitusional",
+        "B": "Mengajak memisahkan diri",
+        "C": "Melakukan intimidasi",
+        "D": "Menolak seluruh keputusan hukum",
+        "E": "Menyebarkan kebencian"
+      },
+      "answer": "A",
+      "explanation": "Perbedaan disalurkan melalui dialog dan mekanisme yang sah.",
+      "weight": 5
+    },
+    {
+      "id": 19,
+      "topic": "Bahasa Indonesia",
+      "question": "Kalimat efektif untuk pengumuman layanan adalah ... (Situasi 19)",
+      "options": {
+        "A": "Diharapkan kepada para warga agar supaya hadir",
+        "B": "Warga diminta hadir pukul 09.00 di aula pelayanan",
+        "C": "Kepada warga yang mana hadir",
+        "D": "Untuk dapat kiranya hadir semua",
+        "E": "Adalah merupakan kewajiban hadir"
+      },
+      "answer": "B",
+      "explanation": "Kalimat efektif menghindari pemborosan kata dan menyampaikan informasi secara jelas.",
+      "weight": 5
+    },
+    {
+      "id": 20,
+      "topic": "Nasionalisme",
+      "question": "Dalam tim yang beranggotakan orang dari berbagai daerah, perilaku yang mencerminkan persatuan adalah ... (Situasi 20)",
+      "options": {
+        "A": "Menghargai perbedaan kebiasaan dan bekerja menuju tujuan bersama",
+        "B": "Membatasi interaksi berdasarkan asal daerah",
+        "C": "Menganggap budaya sendiri paling unggul",
+        "D": "Menolak pendapat minoritas",
+        "E": "Membentuk kelompok eksklusif"
+      },
+      "answer": "A",
+      "explanation": "Persatuan tumbuh melalui penghormatan terhadap keberagaman dan tujuan bersama.",
+      "weight": 5
+    },
+    {
+      "id": 21,
+      "topic": "Integritas",
+      "question": "Atasan meminta Anda mengubah tanggal dokumen agar terlihat tepat waktu. Anda sebaiknya ... (Situasi 21)",
+      "options": {
+        "A": "Mengikuti agar hubungan tetap baik",
+        "B": "Menolak secara santun dan menyampaikan data yang sebenarnya",
+        "C": "Mengubah sebagian tanggal",
+        "D": "Meminta orang lain melakukannya",
+        "E": "Menghapus dokumen lama"
+      },
+      "answer": "B",
+      "explanation": "Kejujuran administrasi harus dijaga meskipun terdapat tekanan.",
+      "weight": 5
+    },
+    {
+      "id": 22,
+      "topic": "Bela Negara",
+      "question": "Ketika menerima pesan provokatif yang berpotensi memecah belah masyarakat, tindakan tepat adalah ... (Situasi 22)",
+      "options": {
+        "A": "Meneruskan agar cepat diketahui",
+        "B": "Membalas dengan provokasi",
+        "C": "Memeriksa kebenaran dan tidak menyebarkan konten provokatif",
+        "D": "Mengubah isi pesan",
+        "E": "Menyimpan lalu menyebarkan di grup lain"
+      },
+      "answer": "C",
+      "explanation": "Sikap kritis terhadap informasi membantu menjaga ketahanan sosial dan persatuan.",
+      "weight": 5
+    },
+    {
+      "id": 23,
+      "topic": "UUD 1945",
+      "question": "Prinsip negara hukum mengandung makna bahwa ... (Situasi 23)",
+      "options": {
+        "A": "Kekuasaan dapat bertindak tanpa batas",
+        "B": "Semua tindakan pemerintahan harus berdasarkan hukum",
+        "C": "Hukum hanya mengikat masyarakat",
+        "D": "Pejabat memiliki kekebalan mutlak",
+        "E": "Aturan dapat diabaikan demi kepentingan pribadi"
+      },
+      "answer": "B",
+      "explanation": "Negara hukum menempatkan hukum sebagai dasar penyelenggaraan kekuasaan.",
+      "weight": 5
+    },
+    {
+      "id": 24,
+      "topic": "Bhinneka Tunggal Ika",
+      "question": "Makna semboyan Bhinneka Tunggal Ika dalam pelayanan adalah ... (Situasi 24)",
+      "options": {
+        "A": "Memberi layanan berbeda karena latar belakang",
+        "B": "Menyamakan semua budaya",
+        "C": "Menghormati keberagaman dalam satu kesatuan bangsa",
+        "D": "Mengutamakan kelompok mayoritas",
+        "E": "Menghindari warga yang berbeda pandangan"
+      },
+      "answer": "C",
+      "explanation": "Semboyan tersebut menegaskan persatuan dalam keberagaman.",
+      "weight": 5
+    },
+    {
+      "id": 25,
+      "topic": "NKRI",
+      "question": "Sikap yang tepat ketika terjadi perbedaan pandangan mengenai kebijakan daerah adalah ... (Situasi 25)",
+      "options": {
+        "A": "Menyelesaikan melalui dialog dan mekanisme konstitusional",
+        "B": "Mengajak memisahkan diri",
+        "C": "Melakukan intimidasi",
+        "D": "Menolak seluruh keputusan hukum",
+        "E": "Menyebarkan kebencian"
+      },
+      "answer": "A",
+      "explanation": "Perbedaan disalurkan melalui dialog dan mekanisme yang sah.",
+      "weight": 5
+    },
+    {
+      "id": 26,
+      "topic": "Bahasa Indonesia",
+      "question": "Kalimat efektif untuk pengumuman layanan adalah ... (Situasi 26)",
+      "options": {
+        "A": "Diharapkan kepada para warga agar supaya hadir",
+        "B": "Warga diminta hadir pukul 09.00 di aula pelayanan",
+        "C": "Kepada warga yang mana hadir",
+        "D": "Untuk dapat kiranya hadir semua",
+        "E": "Adalah merupakan kewajiban hadir"
+      },
+      "answer": "B",
+      "explanation": "Kalimat efektif menghindari pemborosan kata dan menyampaikan informasi secara jelas.",
+      "weight": 5
+    },
+    {
+      "id": 27,
+      "topic": "Nasionalisme",
+      "question": "Dalam tim yang beranggotakan orang dari berbagai daerah, perilaku yang mencerminkan persatuan adalah ... (Situasi 27)",
+      "options": {
+        "A": "Menghargai perbedaan kebiasaan dan bekerja menuju tujuan bersama",
+        "B": "Membatasi interaksi berdasarkan asal daerah",
+        "C": "Menganggap budaya sendiri paling unggul",
+        "D": "Menolak pendapat minoritas",
+        "E": "Membentuk kelompok eksklusif"
+      },
+      "answer": "A",
+      "explanation": "Persatuan tumbuh melalui penghormatan terhadap keberagaman dan tujuan bersama.",
+      "weight": 5
+    },
+    {
+      "id": 28,
+      "topic": "Integritas",
+      "question": "Atasan meminta Anda mengubah tanggal dokumen agar terlihat tepat waktu. Anda sebaiknya ... (Situasi 28)",
+      "options": {
+        "A": "Mengikuti agar hubungan tetap baik",
+        "B": "Menolak secara santun dan menyampaikan data yang sebenarnya",
+        "C": "Mengubah sebagian tanggal",
+        "D": "Meminta orang lain melakukannya",
+        "E": "Menghapus dokumen lama"
+      },
+      "answer": "B",
+      "explanation": "Kejujuran administrasi harus dijaga meskipun terdapat tekanan.",
+      "weight": 5
+    },
+    {
+      "id": 29,
+      "topic": "Bela Negara",
+      "question": "Ketika menerima pesan provokatif yang berpotensi memecah belah masyarakat, tindakan tepat adalah ... (Situasi 29)",
+      "options": {
+        "A": "Meneruskan agar cepat diketahui",
+        "B": "Membalas dengan provokasi",
+        "C": "Memeriksa kebenaran dan tidak menyebarkan konten provokatif",
+        "D": "Mengubah isi pesan",
+        "E": "Menyimpan lalu menyebarkan di grup lain"
+      },
+      "answer": "C",
+      "explanation": "Sikap kritis terhadap informasi membantu menjaga ketahanan sosial dan persatuan.",
+      "weight": 5
+    },
+    {
+      "id": 30,
+      "topic": "UUD 1945",
+      "question": "Prinsip negara hukum mengandung makna bahwa ... (Situasi 30)",
+      "options": {
+        "A": "Kekuasaan dapat bertindak tanpa batas",
+        "B": "Semua tindakan pemerintahan harus berdasarkan hukum",
+        "C": "Hukum hanya mengikat masyarakat",
+        "D": "Pejabat memiliki kekebalan mutlak",
+        "E": "Aturan dapat diabaikan demi kepentingan pribadi"
+      },
+      "answer": "B",
+      "explanation": "Negara hukum menempatkan hukum sebagai dasar penyelenggaraan kekuasaan.",
+      "weight": 5
+    }
+  ]
+}

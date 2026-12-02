@@ -1,0 +1,9 @@
+{
+  "name": "Latihan Soal CPNS 2026",
+  "short_name": "SKD Prep",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#101c35",
+  "lang": "id"
+}
